@@ -1,0 +1,601 @@
+PO Number,PO Date,Business Unit,Supplier,Category,Item Description,Buyer,Quantity,Unit Price,PO Amount,Currency,Status,Need By Date,Receipt Date
+PO100119,2025-04-01,Corporate HQ,Precision Tools Co,MRO,Lubricant Drum,Deepa N,392,8711.37,3414857.04,INR,Closed,2025-04-17,2025-04-25
+PO100207,2025-04-01,Corporate HQ,Ampere Components,Electronics,Microcontroller Unit,Priya S,414,346.59,143488.26,INR,Closed,2025-05-11,2025-05-17
+PO100412,2025-04-02,Chennai Plant,Bluewave Freight,Logistics,Inbound Freight,Vikram R,30,39460.46,1183813.8,INR,Closed,2025-04-17,2025-04-28
+PO100372,2025-04-03,Chennai Plant,Sterling Industrial,MRO,Bearing Set,Priya S,441,2500.43,1102689.63,INR,Closed,2025-05-10,2025-05-13
+PO100102,2025-04-04,Corporate HQ,Vector Electronics,Electronics,PCB Assembly,Deepa N,232,1592.62,369487.84,INR,Closed,2025-05-08,2025-05-05
+PO100164,2025-04-04,Corporate HQ,Kaveri Circuits,Electronics,Sensor Module,Anitha K,92,846.28,77857.76,INR,Open,2025-05-10,
+PO100562,2025-04-05,Chennai Plant,Kaveri Circuits,Electronics,Sensor Module,Deepa N,273,773.34,211121.82,INR,Closed,2025-05-19,2025-05-19
+PO100075,2025-04-06,Pune Plant,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Vikram R,285,5024.94,1432107.9,INR,Closed,2025-05-12,2025-05-17
+PO100242,2025-04-06,Corporate HQ,Insight Advisory,Professional Services,Audit Services,Priya S,1,241870.72,241870.72,INR,Closed,2025-05-18,2025-05-22
+PO100147,2025-04-07,Bengaluru R&D,Bluewave Freight,Logistics,Inbound Freight,Vikram R,26,41342.18,1074896.68,INR,Open,2025-05-11,
+PO100223,2025-04-07,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Rahul M,232,8378.16,1943733.12,INR,Closed,2025-04-16,2025-04-20
+PO100211,2025-04-08,Pune Plant,Bluewave Freight,Logistics,Inbound Freight,Rahul M,27,41809.41,1128854.07,INR,Closed,2025-05-15,2025-05-18
+PO100329,2025-04-08,Chennai Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Priya S,29,8181.03,237249.87,INR,Closed,2025-05-23,2025-05-31
+PO100471,2025-04-09,Pune Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Rahul M,472,5011.35,2365357.2,INR,Open,2025-05-04,
+PO100516,2025-04-09,Bengaluru R&D,SwiftMove Logistics,Logistics,Inbound Freight,Priya S,36,41548.07,1495730.52,INR,Approved,2025-04-23,
+PO100215,2025-04-10,Pune Plant,Kaveri Circuits,Electronics,PCB Assembly,Vikram R,59,1600.49,94428.91,INR,Closed,2025-04-29,2025-05-08
+PO100247,2025-04-11,Corporate HQ,Deccan Alloys,Raw Materials,Aluminium Ingot,Priya S,4,19916.62,79666.48,INR,Closed,2025-05-13,2025-05-09
+PO100531,2025-04-11,Corporate HQ,Vector Electronics,Electronics,Sensor Module,Priya S,189,796.21,150483.69,INR,Open,2025-05-08,
+PO100419,2025-04-12,Chennai Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Deepa N,40,22224.15,888966.0,INR,Closed,2025-04-23,2025-05-01
+PO100059,2025-04-13,Corporate HQ,Vector Electronics,Electronics,Microcontroller Unit,Anitha K,91,288.25,26230.75,INR,Open,2025-05-21,
+PO100565,2025-04-14,Pune Plant,Kaveri Circuits,Electronics,PCB Assembly,Anitha K,37,1621.95,60012.15,INR,Open,2025-05-25,
+PO100025,2025-04-15,Bengaluru R&D,Insight Advisory,Professional Services,Consulting Hours,Deepa N,138,4260.65,587969.7,INR,Closed,2025-05-24,2025-05-29
+PO100379,2025-04-17,Pune Plant,Bridgepoint Consulting,Professional Services,Audit Services,Rahul M,6,268373.72,1610242.32,INR,Open,2025-05-03,
+PO100388,2025-04-17,Corporate HQ,Vector Electronics,Electronics,Sensor Module,Deepa N,159,759.63,120781.17,INR,Closed,2025-05-11,2025-05-20
+PO100586,2025-04-17,Pune Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Vikram R,429,8417.16,3610961.64,INR,Open,2025-05-14,
+PO100192,2025-04-18,Bengaluru R&D,Ampere Components,Electronics,PCB Assembly,Anitha K,114,1620.94,184787.16,INR,Closed,2025-05-31,2025-06-01
+PO100151,2025-04-20,Pune Plant,Vector Electronics,Electronics,PCB Assembly,Deepa N,138,1478.33,204009.54,INR,Open,2025-05-07,
+PO100430,2025-04-20,Pune Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Priya S,248,4735.69,1174451.12,INR,Approved,2025-05-12,
+PO100085,2025-04-21,Chennai Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Anitha K,25,19061.03,476525.75,INR,Approved,2025-05-02,
+PO100172,2025-04-21,Chennai Plant,SwiftMove Logistics,Logistics,Inbound Freight,Vikram R,30,39427.32,1182819.6,INR,Closed,2025-05-09,2025-05-09
+PO100262,2025-04-21,Corporate HQ,Sterling Industrial,MRO,Bearing Set,Deepa N,292,2324.16,678654.72,INR,Closed,2025-05-09,2025-05-11
+PO100281,2025-04-21,Chennai Plant,Vector Electronics,Electronics,PCB Assembly,Priya S,445,1445.2,643114.0,INR,Closed,2025-05-10,2025-05-16
+PO100029,2025-04-22,Corporate HQ,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Anitha K,7,21245.64,148719.48,INR,Closed,2025-06-03,2025-05-31
+PO100431,2025-04-22,Chennai Plant,Bridgepoint Consulting,Professional Services,Audit Services,Priya S,10,250735.34,2507353.4,INR,Open,2025-05-29,
+PO100248,2025-04-23,Bengaluru R&D,Sterling Industrial,MRO,Safety Gloves (box),Vikram R,91,718.11,65348.01,INR,Closed,2025-05-11,2025-05-20
+PO100236,2025-04-25,Bengaluru R&D,Insight Advisory,Professional Services,Consulting Hours,Deepa N,141,4609.29,649909.89,INR,Closed,2025-06-02,2025-06-14
+PO100311,2025-04-25,Chennai Plant,Sterling Industrial,MRO,Lubricant Drum,Rahul M,50,8795.12,439756.0,INR,Closed,2025-06-07,2025-06-06
+PO100398,2025-04-25,Pune Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Anitha K,35,20504.27,717649.45,INR,Closed,2025-05-10,2025-05-06
+PO100573,2025-04-25,Pune Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Rahul M,7,21306.63,149146.41,INR,Closed,2025-05-14,2025-05-14
+PO100266,2025-04-28,Pune Plant,Precision Tools Co,MRO,Lubricant Drum,Vikram R,356,10114.71,3600836.76,INR,Open,2025-06-01,
+PO100383,2025-04-28,Bengaluru R&D,Deccan Alloys,Raw Materials,Aluminium Ingot,Deepa N,30,22745.95,682378.5,INR,Closed,2025-06-11,2025-06-18
+PO100519,2025-04-28,Pune Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Rahul M,6,22475.01,134850.06,INR,Approved,2025-05-26,
+PO100459,2025-04-29,Pune Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Priya S,132,8929.71,1178721.72,INR,Approved,2025-06-07,
+PO100492,2025-04-29,Pune Plant,Kaveri Circuits,Electronics,Microcontroller Unit,Rahul M,406,330.89,134341.34,INR,Closed,2025-05-11,2025-05-16
+PO100507,2025-04-29,Pune Plant,Orbit IT Solutions,IT Hardware,Monitor 27in,Deepa N,23,20296.26,466813.98,INR,Approved,2025-05-17,
+PO100313,2025-04-30,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Laptop,Vikram R,27,77412.79,2090145.33,INR,Open,2025-05-12,
+PO100514,2025-04-30,Corporate HQ,Deccan Alloys,Raw Materials,Copper Wire Coil,Rahul M,122,8629.98,1052857.56,INR,Closed,2025-06-03,2025-05-31
+PO100004,2025-05-01,Corporate HQ,Nimbus Systems,IT Hardware,Monitor 27in,Deepa N,40,17488.25,699530.0,INR,Closed,2025-06-11,2025-06-16
+PO100154,2025-05-02,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Deepa N,1,19247.35,19247.35,INR,Open,2025-06-04,
+PO100087,2025-05-04,Corporate HQ,Deccan Alloys,Raw Materials,Copper Wire Coil,Anitha K,22,9519.17,209421.74,INR,Closed,2025-05-17,2025-05-26
+PO100094,2025-05-04,Chennai Plant,SwiftMove Logistics,Logistics,Warehouse Handling,Vikram R,26,14330.46,372591.96,INR,Closed,2025-05-26,2025-05-28
+PO100258,2025-05-04,Bengaluru R&D,Bluewave Freight,Logistics,Inbound Freight,Anitha K,20,34935.18,698703.6,INR,Closed,2025-05-29,2025-06-05
+PO100564,2025-05-05,Pune Plant,Kaveri Circuits,Electronics,PCB Assembly,Vikram R,315,1569.9,494518.5,INR,Closed,2025-06-08,2025-06-11
+PO100576,2025-05-06,Chennai Plant,Kaveri Circuits,Electronics,Microcontroller Unit,Vikram R,89,293.97,26163.33,INR,Closed,2025-05-16,2025-05-19
+PO100006,2025-05-08,Pune Plant,Precision Tools Co,MRO,Lubricant Drum,Vikram R,70,9721.2,680484.0,INR,Open,2025-05-25,
+PO100451,2025-05-08,Pune Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Priya S,473,4782.37,2262061.01,INR,Closed,2025-06-21,2025-06-24
+PO100571,2025-05-08,Pune Plant,Precision Tools Co,MRO,Bearing Set,Anitha K,272,2571.3,699393.6,INR,Closed,2025-06-12,2025-06-11
+PO100298,2025-05-09,Pune Plant,Ampere Components,Electronics,PCB Assembly,Vikram R,103,1502.91,154799.73,INR,Closed,2025-06-23,2025-07-03
+PO100299,2025-05-09,Chennai Plant,Kaveri Circuits,Electronics,Sensor Module,Rahul M,194,758.5,147149.0,INR,Closed,2025-05-29,2025-05-28
+PO100579,2025-05-09,Bengaluru R&D,Nimbus Systems,IT Hardware,Monitor 27in,Rahul M,8,19913.18,159305.44,INR,Closed,2025-05-31,2025-06-03
+PO100447,2025-05-10,Chennai Plant,Orbit IT Solutions,IT Hardware,Network Switch,Rahul M,5,50904.56,254522.8,INR,Closed,2025-06-20,2025-06-26
+PO100276,2025-05-11,Pune Plant,Bridgepoint Consulting,Professional Services,Consulting Hours,Anitha K,80,4789.97,383197.6,INR,Open,2025-05-19,
+PO100349,2025-05-11,Chennai Plant,Precision Tools Co,MRO,Safety Gloves (box),Priya S,397,648.71,257537.87,INR,Closed,2025-06-12,2025-06-22
+PO100442,2025-05-11,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Vikram R,35,19645.23,687583.05,INR,Approved,2025-05-20,
+PO100551,2025-05-12,Chennai Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Rahul M,19,20485.7,389228.3,INR,Closed,2025-06-26,2025-06-25
+PO100397,2025-05-14,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Monitor 27in,Anitha K,25,18656.48,466412.0,INR,Open,2025-06-13,
+PO100524,2025-05-14,Pune Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Vikram R,10,19792.23,197922.3,INR,Closed,2025-06-10,2025-06-14
+PO100141,2025-05-15,Bengaluru R&D,Vector Electronics,Electronics,Microcontroller Unit,Vikram R,226,350.55,79224.3,INR,Closed,2025-05-23,2025-05-27
+PO100436,2025-05-15,Bengaluru R&D,Kaveri Circuits,Electronics,PCB Assembly,Anitha K,383,1381.22,529007.26,INR,Closed,2025-05-28,2025-05-31
+PO100038,2025-05-16,Chennai Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Anitha K,420,8424.43,3538260.6,INR,Approved,2025-06-30,
+PO100177,2025-05-16,Pune Plant,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Vikram R,121,5674.76,686645.96,INR,Closed,2025-05-31,2025-06-03
+PO100476,2025-05-16,Pune Plant,Insight Advisory,Professional Services,Audit Services,Anitha K,14,254839.84,3567757.76,INR,Cancelled,2025-06-17,
+PO100195,2025-05-17,Corporate HQ,Sterling Industrial,MRO,Lubricant Drum,Rahul M,141,9313.12,1313149.92,INR,Open,2025-06-07,
+PO100574,2025-05-17,Corporate HQ,Kaveri Circuits,Electronics,Microcontroller Unit,Priya S,132,351.54,46403.28,INR,Open,2025-05-24,
+PO100034,2025-05-18,Chennai Plant,Vector Electronics,Electronics,Microcontroller Unit,Vikram R,379,313.76,118915.04,INR,Closed,2025-06-15,2025-06-24
+PO100315,2025-05-18,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Laptop,Anitha K,2,67274.07,134548.14,INR,Closed,2025-06-03,2025-05-31
+PO100231,2025-05-19,Chennai Plant,Orbit IT Solutions,IT Hardware,Monitor 27in,Vikram R,31,17743.54,550049.74,INR,Closed,2025-06-03,2025-06-01
+PO100411,2025-05-19,Chennai Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Priya S,24,22023.16,528555.84,INR,Closed,2025-05-31,2025-06-11
+PO100318,2025-05-22,Chennai Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Deepa N,24,19595.74,470297.76,INR,Closed,2025-06-12,2025-06-09
+PO100361,2025-05-22,Corporate HQ,Sterling Industrial,MRO,Lubricant Drum,Rahul M,248,8841.14,2192602.72,INR,Cancelled,2025-06-03,
+PO100062,2025-05-23,Pune Plant,Sterling Industrial,MRO,Bearing Set,Rahul M,36,2600.71,93625.56,INR,Open,2025-06-17,
+PO100563,2025-05-23,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Vikram R,117,5746.29,672315.93,INR,Closed,2025-06-16,2025-06-27
+PO100097,2025-05-25,Bengaluru R&D,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Rahul M,336,5361.99,1801628.64,INR,Closed,2025-06-23,2025-06-29
+PO100191,2025-05-25,Bengaluru R&D,Bridgepoint Consulting,Professional Services,Audit Services,Anitha K,24,259800.84,6235220.16,INR,Closed,2025-06-06,2025-06-01
+PO100375,2025-05-25,Chennai Plant,Ampere Components,Electronics,PCB Assembly,Rahul M,492,1322.12,650483.04,INR,Closed,2025-07-07,2025-07-09
+PO100296,2025-05-27,Corporate HQ,Ampere Components,Electronics,Microcontroller Unit,Rahul M,47,344.37,16185.39,INR,Closed,2025-06-14,2025-06-18
+PO100330,2025-05-27,Pune Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Rahul M,71,5775.0,410025.0,INR,Closed,2025-06-11,2025-06-06
+PO100405,2025-05-27,Chennai Plant,Precision Tools Co,MRO,Lubricant Drum,Vikram R,486,9288.27,4514099.22,INR,Cancelled,2025-06-14,
+PO100074,2025-05-28,Pune Plant,Precision Tools Co,MRO,Lubricant Drum,Vikram R,60,8788.58,527314.8,INR,Approved,2025-07-07,
+PO100134,2025-05-28,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Vikram R,27,4719.38,127423.26,INR,Approved,2025-06-09,
+PO100273,2025-05-28,Pune Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Deepa N,11,20399.05,224389.55,INR,Closed,2025-07-03,2025-07-07
+PO100370,2025-05-28,Chennai Plant,Kaveri Circuits,Electronics,Sensor Module,Deepa N,413,729.69,301361.97,INR,Closed,2025-06-29,2025-06-25
+PO100401,2025-05-28,Pune Plant,Vector Electronics,Electronics,Microcontroller Unit,Anitha K,114,353.18,40262.52,INR,Closed,2025-07-02,2025-07-10
+PO100204,2025-05-29,Pune Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Deepa N,10,23421.23,234212.3,INR,Open,2025-06-08,
+PO100293,2025-05-29,Chennai Plant,Sterling Industrial,MRO,Lubricant Drum,Anitha K,479,10177.98,4875252.42,INR,Closed,2025-06-27,2025-07-02
+PO100530,2025-05-30,Corporate HQ,Nimbus Systems,IT Hardware,Network Switch,Vikram R,9,52677.87,474100.83,INR,Open,2025-06-07,
+PO100108,2025-05-31,Bengaluru R&D,SwiftMove Logistics,Logistics,Warehouse Handling,Vikram R,25,15478.42,386960.5,INR,Approved,2025-07-12,
+PO100509,2025-05-31,Chennai Plant,Ampere Components,Electronics,PCB Assembly,Vikram R,177,1587.83,281045.91,INR,Closed,2025-06-08,2025-06-05
+PO100028,2025-06-01,Chennai Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Deepa N,294,8039.56,2363630.64,INR,Closed,2025-07-11,2025-07-21
+PO100461,2025-06-01,Chennai Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Deepa N,370,5805.9,2148183.0,INR,Closed,2025-07-08,2025-07-19
+PO100592,2025-06-01,Chennai Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Vikram R,67,9667.8,647742.6,INR,Closed,2025-07-06,2025-07-09
+PO100595,2025-06-02,Chennai Plant,Kaveri Circuits,Electronics,Microcontroller Unit,Deepa N,28,328.24,9190.72,INR,Open,2025-07-12,
+PO100409,2025-06-03,Corporate HQ,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Anitha K,469,8467.12,3971079.28,INR,Open,2025-06-12,
+PO100073,2025-06-04,Bengaluru R&D,Nimbus Systems,IT Hardware,Laptop,Rahul M,15,73819.02,1107285.3,INR,Open,2025-06-13,
+PO100105,2025-06-04,Chennai Plant,Ampere Components,Electronics,Microcontroller Unit,Deepa N,438,354.39,155222.82,INR,Closed,2025-07-11,2025-07-18
+PO100103,2025-06-06,Corporate HQ,Bluewave Freight,Logistics,Inbound Freight,Priya S,1,34632.17,34632.17,INR,Open,2025-06-22,
+PO100501,2025-06-06,Bengaluru R&D,Ampere Components,Electronics,Sensor Module,Rahul M,393,735.23,288945.39,INR,Closed,2025-07-14,2025-07-25
+PO100113,2025-06-07,Pune Plant,SwiftMove Logistics,Logistics,Inbound Freight,Priya S,32,36606.69,1171414.08,INR,Open,2025-06-24,
+PO100513,2025-06-07,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Laptop,Priya S,28,80619.82,2257354.96,INR,Closed,2025-06-25,2025-07-06
+PO100214,2025-06-08,Pune Plant,Kaveri Circuits,Electronics,Sensor Module,Priya S,20,743.79,14875.8,INR,Closed,2025-06-20,2025-06-20
+PO100417,2025-06-08,Chennai Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Vikram R,230,8798.88,2023742.4,INR,Closed,2025-07-14,2025-07-15
+PO100031,2025-06-10,Corporate HQ,SwiftMove Logistics,Logistics,Warehouse Handling,Priya S,27,13901.35,375336.45,INR,Closed,2025-07-15,2025-07-17
+PO100424,2025-06-10,Chennai Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Priya S,16,4807.13,76914.08,INR,Closed,2025-07-24,2025-07-19
+PO100163,2025-06-11,Corporate HQ,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Rahul M,252,5244.08,1321508.16,INR,Closed,2025-06-21,2025-06-20
+PO100173,2025-06-11,Pune Plant,Sterling Industrial,MRO,Bearing Set,Vikram R,412,2323.33,957211.96,INR,Approved,2025-07-04,
+PO100464,2025-06-11,Corporate HQ,Bluewave Freight,Logistics,Warehouse Handling,Priya S,13,14504.66,188560.58,INR,Closed,2025-07-08,2025-07-05
+PO100534,2025-06-11,Chennai Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Priya S,85,5035.93,428054.05,INR,Closed,2025-07-02,2025-07-05
+PO100080,2025-06-12,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Priya S,222,8020.36,1780519.92,INR,Closed,2025-06-22,2025-07-01
+PO100270,2025-06-12,Chennai Plant,Sterling Industrial,MRO,Lubricant Drum,Deepa N,310,9829.62,3047182.2,INR,Open,2025-07-10,
+PO100578,2025-06-12,Chennai Plant,Bridgepoint Consulting,Professional Services,Consulting Hours,Rahul M,44,4528.84,199268.96,INR,Open,2025-06-27,
+PO100199,2025-06-13,Chennai Plant,Vector Electronics,Electronics,PCB Assembly,Rahul M,478,1521.17,727119.26,INR,Closed,2025-06-20,2025-06-21
+PO100244,2025-06-14,Chennai Plant,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Rahul M,90,5273.08,474577.2,INR,Closed,2025-07-23,2025-07-21
+PO100122,2025-06-16,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Vikram R,240,8105.48,1945315.2,INR,Approved,2025-07-02,
+PO100527,2025-06-17,Corporate HQ,Precision Tools Co,MRO,Lubricant Drum,Anitha K,248,10465.49,2595441.52,INR,Closed,2025-07-30,2025-07-26
+PO100582,2025-06-18,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Deepa N,31,5679.98,176079.38,INR,Approved,2025-06-30,
+PO100024,2025-06-19,Pune Plant,Bluewave Freight,Logistics,Warehouse Handling,Vikram R,36,15309.34,551136.24,INR,Closed,2025-06-27,2025-06-25
+PO100032,2025-06-19,Corporate HQ,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Rahul M,491,5499.24,2700126.84,INR,Closed,2025-07-19,2025-07-18
+PO100072,2025-06-19,Corporate HQ,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Priya S,87,5277.59,459150.33,INR,Approved,2025-07-02,
+PO100107,2025-06-20,Chennai Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Deepa N,206,8615.43,1774778.58,INR,Closed,2025-07-06,2025-07-07
+PO100023,2025-06-21,Pune Plant,Sterling Industrial,MRO,Lubricant Drum,Deepa N,97,10737.45,1041532.65,INR,Closed,2025-06-29,2025-07-08
+PO100544,2025-06-21,Chennai Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Vikram R,37,22862.44,845910.28,INR,Cancelled,2025-07-29,
+PO100132,2025-06-22,Chennai Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Priya S,186,9812.26,1825080.36,INR,Closed,2025-06-30,2025-06-29
+PO100145,2025-06-22,Pune Plant,Bridgepoint Consulting,Professional Services,Audit Services,Priya S,16,243044.13,3888706.08,INR,Closed,2025-07-11,2025-07-09
+PO100014,2025-06-23,Chennai Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Anitha K,8,20471.05,163768.4,INR,Closed,2025-07-03,2025-07-02
+PO100206,2025-06-23,Corporate HQ,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Deepa N,4,22745.33,90981.32,INR,Closed,2025-07-18,2025-07-13
+PO100212,2025-06-23,Chennai Plant,Orbit IT Solutions,IT Hardware,Laptop,Priya S,24,73906.73,1773761.52,INR,Closed,2025-06-30,2025-07-09
+PO100420,2025-06-23,Pune Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Anitha K,299,9143.99,2734053.01,INR,Closed,2025-07-22,2025-07-18
+PO100485,2025-06-23,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Rahul M,17,19322.25,328478.25,INR,Open,2025-07-03,
+PO100124,2025-06-24,Pune Plant,Bridgepoint Consulting,Professional Services,Consulting Hours,Rahul M,472,4050.4,1911788.8,INR,Closed,2025-07-04,2025-07-11
+PO100140,2025-06-24,Chennai Plant,Insight Advisory,Professional Services,Audit Services,Anitha K,8,276629.12,2213032.96,INR,Closed,2025-07-06,2025-07-18
+PO100283,2025-06-24,Bengaluru R&D,Kaveri Circuits,Electronics,PCB Assembly,Deepa N,203,1399.34,284066.02,INR,Approved,2025-07-29,
+PO100360,2025-06-24,Pune Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Rahul M,265,8347.48,2212082.2,INR,Approved,2025-07-19,
+PO100552,2025-06-24,Bengaluru R&D,Bluewave Freight,Logistics,Warehouse Handling,Anitha K,11,16491.11,181402.21,INR,Closed,2025-07-15,2025-07-17
+PO100129,2025-06-26,Bengaluru R&D,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Rahul M,143,5714.98,817242.14,INR,Approved,2025-07-15,
+PO100246,2025-06-26,Chennai Plant,Precision Tools Co,MRO,Bearing Set,Anitha K,26,2300.77,59820.02,INR,Approved,2025-07-09,
+PO100065,2025-06-27,Corporate HQ,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Rahul M,251,5154.61,1293807.11,INR,Closed,2025-07-22,2025-07-25
+PO100250,2025-06-28,Corporate HQ,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Deepa N,97,5090.01,493730.97,INR,Closed,2025-07-16,2025-07-20
+PO100449,2025-06-28,Corporate HQ,Kaveri Circuits,Electronics,Sensor Module,Anitha K,237,871.76,206607.12,INR,Approved,2025-07-11,
+PO100457,2025-06-28,Chennai Plant,Vector Electronics,Electronics,Microcontroller Unit,Anitha K,475,304.24,144514.0,INR,Closed,2025-08-02,2025-08-03
+PO100243,2025-06-29,Pune Plant,Nimbus Systems,IT Hardware,Laptop,Deepa N,32,76980.43,2463373.76,INR,Closed,2025-08-11,2025-08-23
+PO100343,2025-06-29,Bengaluru R&D,Vector Electronics,Electronics,Sensor Module,Vikram R,398,790.78,314730.44,INR,Open,2025-07-06,
+PO100391,2025-06-29,Bengaluru R&D,Ampere Components,Electronics,PCB Assembly,Priya S,63,1606.46,101206.98,INR,Closed,2025-08-04,2025-08-07
+PO100520,2025-06-29,Chennai Plant,Nimbus Systems,IT Hardware,Monitor 27in,Vikram R,15,19103.89,286558.35,INR,Cancelled,2025-07-18,
+PO100257,2025-06-30,Chennai Plant,Ampere Components,Electronics,Sensor Module,Deepa N,407,848.03,345148.21,INR,Closed,2025-07-27,2025-07-25
+PO100022,2025-07-01,Corporate HQ,SwiftMove Logistics,Logistics,Warehouse Handling,Vikram R,28,16104.15,450916.2,INR,Closed,2025-07-29,2025-08-05
+PO100216,2025-07-01,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Priya S,33,8448.55,278802.15,INR,Closed,2025-08-06,2025-08-17
+PO100345,2025-07-01,Bengaluru R&D,Nimbus Systems,IT Hardware,Monitor 27in,Rahul M,20,19572.99,391459.8,INR,Approved,2025-07-25,
+PO100149,2025-07-02,Corporate HQ,Sterling Industrial,MRO,Lubricant Drum,Rahul M,338,8902.34,3008990.92,INR,Closed,2025-08-05,2025-08-03
+PO100161,2025-07-05,Pune Plant,Nimbus Systems,IT Hardware,Laptop,Deepa N,29,70287.67,2038342.43,INR,Closed,2025-07-21,2025-07-28
+PO100515,2025-07-05,Corporate HQ,Vector Electronics,Electronics,Sensor Module,Deepa N,261,795.84,207714.24,INR,Closed,2025-08-13,2025-08-12
+PO100589,2025-07-05,Chennai Plant,Vector Electronics,Electronics,PCB Assembly,Rahul M,259,1337.57,346430.63,INR,Closed,2025-07-24,2025-08-03
+PO100241,2025-07-06,Bengaluru R&D,Nimbus Systems,IT Hardware,Monitor 27in,Deepa N,27,17392.41,469595.07,INR,Open,2025-08-18,
+PO100063,2025-07-07,Corporate HQ,Bridgepoint Consulting,Professional Services,Audit Services,Deepa N,24,268182.85,6436388.4,INR,Approved,2025-08-10,
+PO100081,2025-07-07,Chennai Plant,Insight Advisory,Professional Services,Audit Services,Anitha K,12,260885.75,3130629.0,INR,Open,2025-08-16,
+PO100275,2025-07-07,Bengaluru R&D,Precision Tools Co,MRO,Bearing Set,Deepa N,411,2446.74,1005610.14,INR,Closed,2025-07-14,2025-07-11
+PO100291,2025-07-08,Corporate HQ,Bluewave Freight,Logistics,Inbound Freight,Rahul M,37,38171.91,1412360.67,INR,Closed,2025-07-20,2025-07-16
+PO100577,2025-07-09,Bengaluru R&D,Vector Electronics,Electronics,Microcontroller Unit,Priya S,60,335.16,20109.6,INR,Closed,2025-08-16,2025-08-25
+PO100021,2025-07-10,Chennai Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Priya S,22,19844.2,436572.4,INR,Closed,2025-07-17,2025-07-23
+PO100253,2025-07-10,Pune Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Rahul M,148,5303.33,784892.84,INR,Closed,2025-07-25,2025-08-03
+PO100162,2025-07-11,Chennai Plant,SwiftMove Logistics,Logistics,Warehouse Handling,Deepa N,32,15786.22,505159.04,INR,Closed,2025-08-20,2025-08-29
+PO100374,2025-07-11,Pune Plant,Orbit IT Solutions,IT Hardware,Network Switch,Deepa N,19,47463.27,901802.13,INR,Cancelled,2025-07-31,
+PO100380,2025-07-11,Chennai Plant,Sterling Industrial,MRO,Safety Gloves (box),Priya S,483,616.41,297726.03,INR,Open,2025-08-08,
+PO100056,2025-07-12,Chennai Plant,Ampere Components,Electronics,Sensor Module,Deepa N,169,869.85,147004.65,INR,Closed,2025-08-18,2025-08-27
+PO100310,2025-07-12,Pune Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Rahul M,39,20205.78,788025.42,INR,Open,2025-08-20,
+PO100068,2025-07-13,Pune Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Vikram R,464,7958.88,3692920.32,INR,Closed,2025-08-15,2025-08-26
+PO100288,2025-07-13,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Priya S,290,5537.82,1605967.8,INR,Approved,2025-08-03,
+PO100466,2025-07-13,Chennai Plant,SwiftMove Logistics,Logistics,Warehouse Handling,Vikram R,20,16798.62,335972.4,INR,Closed,2025-08-18,2025-08-23
+PO100135,2025-07-14,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Anitha K,160,8537.85,1366056.0,INR,Closed,2025-08-17,2025-08-23
+PO100359,2025-07-14,Corporate HQ,Bridgepoint Consulting,Professional Services,Consulting Hours,Rahul M,39,4228.33,164904.87,INR,Closed,2025-07-28,2025-07-25
+PO100017,2025-07-15,Bengaluru R&D,SwiftMove Logistics,Logistics,Inbound Freight,Priya S,34,37224.25,1265624.5,INR,Approved,2025-08-25,
+PO100560,2025-07-15,Pune Plant,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Priya S,273,5260.54,1436127.42,INR,Open,2025-07-29,
+PO100414,2025-07-16,Pune Plant,Nimbus Systems,IT Hardware,Monitor 27in,Rahul M,19,20066.38,381261.22,INR,Closed,2025-08-28,2025-08-23
+PO100435,2025-07-16,Chennai Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Deepa N,353,8750.64,3088975.92,INR,Open,2025-07-30,
+PO100131,2025-07-18,Pune Plant,Insight Advisory,Professional Services,Audit Services,Priya S,26,259244.21,6740349.46,INR,Closed,2025-07-29,2025-07-29
+PO100543,2025-07-18,Bengaluru R&D,SwiftMove Logistics,Logistics,Warehouse Handling,Deepa N,40,16210.1,648404.0,INR,Open,2025-08-31,
+PO100444,2025-07-21,Corporate HQ,Insight Advisory,Professional Services,Consulting Hours,Priya S,157,4797.52,753210.64,INR,Open,2025-07-28,
+PO100261,2025-07-22,Corporate HQ,Deccan Alloys,Raw Materials,Copper Wire Coil,Rahul M,374,9231.48,3452573.52,INR,Closed,2025-08-23,2025-08-23
+PO100106,2025-07-23,Pune Plant,Sterling Industrial,MRO,Lubricant Drum,Deepa N,327,9494.27,3104626.29,INR,Approved,2025-08-11,
+PO100352,2025-07-23,Pune Plant,Sterling Industrial,MRO,Safety Gloves (box),Deepa N,444,596.03,264637.32,INR,Closed,2025-07-30,2025-07-27
+PO100121,2025-07-24,Corporate HQ,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Rahul M,221,9049.83,2000012.43,INR,Closed,2025-09-06,2025-09-12
+PO100230,2025-07-25,Pune Plant,Ampere Components,Electronics,Sensor Module,Rahul M,356,828.75,295035.0,INR,Closed,2025-08-10,2025-08-16
+PO100416,2025-07-25,Bengaluru R&D,Kaveri Circuits,Electronics,Microcontroller Unit,Anitha K,351,349.08,122527.08,INR,Approved,2025-08-04,
+PO100077,2025-07-26,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Vikram R,32,19057.53,609840.96,INR,Open,2025-08-23,
+PO100301,2025-07-26,Pune Plant,Vector Electronics,Electronics,Microcontroller Unit,Anitha K,20,305.51,6110.2,INR,Closed,2025-09-09,2025-09-08
+PO100512,2025-07-26,Chennai Plant,Ampere Components,Electronics,Sensor Module,Vikram R,116,737.77,85581.32,INR,Closed,2025-09-05,2025-09-03
+PO100523,2025-07-26,Bengaluru R&D,Sterling Industrial,MRO,Safety Gloves (box),Anitha K,92,709.31,65256.52,INR,Open,2025-08-24,
+PO100118,2025-07-27,Bengaluru R&D,Ampere Components,Electronics,Microcontroller Unit,Anitha K,100,331.32,33132.0,INR,Closed,2025-08-06,2025-08-17
+PO100278,2025-07-27,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Rahul M,24,19529.9,468717.6,INR,Approved,2025-08-26,
+PO100490,2025-07-27,Pune Plant,Nimbus Systems,IT Hardware,Laptop,Rahul M,2,68300.31,136600.62,INR,Closed,2025-08-21,2025-08-30
+PO100053,2025-07-28,Chennai Plant,SwiftMove Logistics,Logistics,Inbound Freight,Deepa N,30,38329.41,1149882.3,INR,Closed,2025-08-28,2025-09-01
+PO100363,2025-07-29,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Anitha K,38,22583.09,858157.42,INR,Open,2025-09-09,
+PO100196,2025-07-30,Bengaluru R&D,Ampere Components,Electronics,Microcontroller Unit,Priya S,379,303.61,115068.19,INR,Approved,2025-08-08,
+PO100408,2025-07-30,Pune Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Rahul M,305,8757.42,2671013.1,INR,Closed,2025-08-19,2025-08-22
+PO100144,2025-07-31,Pune Plant,Kaveri Circuits,Electronics,Sensor Module,Rahul M,269,734.87,197680.03,INR,Open,2025-08-26,
+PO100335,2025-08-01,Corporate HQ,SwiftMove Logistics,Logistics,Inbound Freight,Rahul M,39,38388.79,1497162.81,INR,Open,2025-08-24,
+PO100428,2025-08-01,Chennai Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Vikram R,377,9177.5,3459917.5,INR,Open,2025-09-07,
+PO100429,2025-08-01,Pune Plant,Nimbus Systems,IT Hardware,Monitor 27in,Priya S,15,16669.94,250049.1,INR,Open,2025-09-13,
+PO100001,2025-08-02,Chennai Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Rahul M,56,5310.4,297382.4,INR,Approved,2025-08-12,
+PO100045,2025-08-03,Corporate HQ,Precision Tools Co,MRO,Lubricant Drum,Priya S,364,9258.94,3370254.16,INR,Closed,2025-09-08,2025-09-11
+PO100227,2025-08-03,Chennai Plant,Vector Electronics,Electronics,PCB Assembly,Anitha K,180,1375.68,247622.4,INR,Closed,2025-09-11,2025-09-18
+PO100249,2025-08-03,Corporate HQ,Orbit IT Solutions,IT Hardware,Laptop,Vikram R,25,75490.58,1887264.5,INR,Closed,2025-09-16,2025-09-20
+PO100426,2025-08-03,Chennai Plant,Sterling Industrial,MRO,Safety Gloves (box),Deepa N,114,714.53,81456.42,INR,Approved,2025-09-03,
+PO100597,2025-08-03,Bengaluru R&D,Insight Advisory,Professional Services,Audit Services,Anitha K,22,257298.4,5660564.8,INR,Open,2025-09-03,
+PO100591,2025-08-04,Corporate HQ,Ampere Components,Electronics,Sensor Module,Vikram R,179,708.3,126785.7,INR,Approved,2025-08-22,
+PO100005,2025-08-06,Corporate HQ,Bridgepoint Consulting,Professional Services,Audit Services,Anitha K,12,263444.69,3161336.28,INR,Closed,2025-08-28,2025-09-01
+PO100220,2025-08-06,Pune Plant,Kaveri Circuits,Electronics,Microcontroller Unit,Priya S,455,317.72,144562.6,INR,Closed,2025-08-13,2025-08-24
+PO100441,2025-08-06,Bengaluru R&D,Bluewave Freight,Logistics,Warehouse Handling,Anitha K,1,14860.97,14860.97,INR,Closed,2025-08-14,2025-08-26
+PO100454,2025-08-06,Chennai Plant,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Rahul M,475,5590.58,2655525.5,INR,Open,2025-08-31,
+PO100384,2025-08-08,Corporate HQ,Nimbus Systems,IT Hardware,Laptop,Deepa N,15,68603.28,1029049.2,INR,Closed,2025-09-21,2025-09-23
+PO100392,2025-08-08,Corporate HQ,Bridgepoint Consulting,Professional Services,Consulting Hours,Anitha K,351,4461.87,1566116.37,INR,Open,2025-09-16,
+PO100470,2025-08-08,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Network Switch,Vikram R,37,50187.6,1856941.2,INR,Cancelled,2025-08-24,
+PO100044,2025-08-09,Corporate HQ,Deccan Alloys,Raw Materials,Copper Wire Coil,Deepa N,230,8236.05,1894291.5,INR,Open,2025-08-21,
+PO100093,2025-08-09,Pune Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Anitha K,17,19820.26,336944.42,INR,Closed,2025-08-31,2025-09-02
+PO100355,2025-08-09,Chennai Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Anitha K,20,21467.31,429346.2,INR,Approved,2025-09-17,
+PO100481,2025-08-09,Pune Plant,Precision Tools Co,MRO,Lubricant Drum,Priya S,93,10375.17,964890.81,INR,Closed,2025-09-23,2025-09-19
+PO100205,2025-08-10,Pune Plant,Vector Electronics,Electronics,PCB Assembly,Rahul M,396,1369.32,542250.72,INR,Closed,2025-09-09,2025-09-12
+PO100309,2025-08-10,Pune Plant,Ampere Components,Electronics,Microcontroller Unit,Priya S,289,289.62,83700.18,INR,Open,2025-08-27,
+PO100197,2025-08-11,Bengaluru R&D,SwiftMove Logistics,Logistics,Inbound Freight,Priya S,33,40132.33,1324366.89,INR,Closed,2025-09-17,2025-09-16
+PO100550,2025-08-11,Chennai Plant,Precision Tools Co,MRO,Safety Gloves (box),Priya S,427,657.41,280714.07,INR,Closed,2025-09-15,2025-09-12
+PO100491,2025-08-12,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Vikram R,77,8224.62,633295.74,INR,Closed,2025-09-02,2025-09-07
+PO100599,2025-08-12,Chennai Plant,Insight Advisory,Professional Services,Consulting Hours,Anitha K,398,4795.16,1908473.68,INR,Approved,2025-09-16,
+PO100012,2025-08-13,Pune Plant,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Deepa N,154,4684.68,721440.72,INR,Closed,2025-09-15,2025-09-20
+PO100040,2025-08-13,Pune Plant,Sterling Industrial,MRO,Safety Gloves (box),Anitha K,35,610.9,21381.5,INR,Open,2025-09-08,
+PO100185,2025-08-13,Chennai Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Anitha K,18,20851.95,375335.1,INR,Approved,2025-09-26,
+PO100302,2025-08-13,Chennai Plant,Ampere Components,Electronics,Sensor Module,Deepa N,192,799.63,153528.96,INR,Closed,2025-09-22,2025-09-21
+PO100483,2025-08-14,Chennai Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Priya S,471,5493.5,2587438.5,INR,Closed,2025-09-05,2025-09-03
+PO100128,2025-08-15,Bengaluru R&D,Bluewave Freight,Logistics,Inbound Freight,Rahul M,36,39878.4,1435622.4,INR,Cancelled,2025-09-24,
+PO100333,2025-08-15,Bengaluru R&D,Deccan Alloys,Raw Materials,Aluminium Ingot,Deepa N,1,20404.79,20404.79,INR,Open,2025-08-24,
+PO100224,2025-08-16,Corporate HQ,Deccan Alloys,Raw Materials,Copper Wire Coil,Priya S,53,8822.98,467617.94,INR,Approved,2025-09-26,
+PO100334,2025-08-16,Corporate HQ,Vector Electronics,Electronics,Sensor Module,Vikram R,214,774.41,165723.74,INR,Closed,2025-09-26,2025-09-25
+PO100008,2025-08-17,Corporate HQ,Sterling Industrial,MRO,Safety Gloves (box),Anitha K,252,684.68,172539.36,INR,Closed,2025-08-28,2025-09-01
+PO100036,2025-08-17,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Vikram R,396,4828.21,1911971.16,INR,Approved,2025-09-20,
+PO100041,2025-08-17,Pune Plant,Kaveri Circuits,Electronics,PCB Assembly,Deepa N,187,1561.37,291976.19,INR,Closed,2025-09-09,2025-09-04
+PO100203,2025-08-17,Bengaluru R&D,Ampere Components,Electronics,PCB Assembly,Vikram R,302,1572.82,474991.64,INR,Approved,2025-09-14,
+PO100332,2025-08-18,Pune Plant,Insight Advisory,Professional Services,Consulting Hours,Deepa N,370,4225.45,1563416.5,INR,Closed,2025-09-10,2025-09-06
+PO100030,2025-08-20,Bengaluru R&D,Nimbus Systems,IT Hardware,Monitor 27in,Deepa N,29,18718.2,542827.8,INR,Closed,2025-09-26,2025-09-28
+PO100069,2025-08-21,Pune Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Priya S,37,23370.71,864716.27,INR,Open,2025-09-05,
+PO100496,2025-08-21,Chennai Plant,Sterling Industrial,MRO,Lubricant Drum,Anitha K,78,8718.94,680077.32,INR,Closed,2025-10-02,2025-10-11
+PO100158,2025-08-22,Corporate HQ,Precision Tools Co,MRO,Safety Gloves (box),Deepa N,193,620.03,119665.79,INR,Closed,2025-09-17,2025-09-27
+PO100396,2025-08-22,Chennai Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Vikram R,331,9396.11,3110112.41,INR,Open,2025-09-16,
+PO100324,2025-08-23,Pune Plant,Insight Advisory,Professional Services,Audit Services,Rahul M,6,243234.05,1459404.3,INR,Approved,2025-09-30,
+PO100456,2025-08-23,Corporate HQ,Precision Tools Co,MRO,Safety Gloves (box),Priya S,25,652.58,16314.5,INR,Closed,2025-09-30,2025-10-09
+PO100282,2025-08-24,Bengaluru R&D,Bluewave Freight,Logistics,Inbound Freight,Priya S,5,39731.19,198655.95,INR,Open,2025-10-02,
+PO100138,2025-08-26,Chennai Plant,Kaveri Circuits,Electronics,PCB Assembly,Vikram R,400,1544.42,617768.0,INR,Closed,2025-09-05,2025-09-15
+PO100403,2025-08-26,Chennai Plant,Vector Electronics,Electronics,Sensor Module,Deepa N,445,810.14,360512.3,INR,Closed,2025-09-18,2025-09-13
+PO100407,2025-08-26,Chennai Plant,Precision Tools Co,MRO,Lubricant Drum,Deepa N,78,9089.97,709017.66,INR,Approved,2025-09-06,
+PO100590,2025-08-26,Pune Plant,Bluewave Freight,Logistics,Warehouse Handling,Rahul M,27,14012.77,378344.79,INR,Cancelled,2025-09-11,
+PO100061,2025-08-27,Bengaluru R&D,Insight Advisory,Professional Services,Consulting Hours,Vikram R,139,4418.5,614171.5,INR,Closed,2025-09-28,2025-09-25
+PO100487,2025-08-30,Chennai Plant,Bluewave Freight,Logistics,Warehouse Handling,Priya S,2,14257.06,28514.12,INR,Approved,2025-09-10,
+PO100126,2025-09-01,Chennai Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Vikram R,330,4735.47,1562705.1,INR,Open,2025-10-08,
+PO100280,2025-09-01,Pune Plant,Kaveri Circuits,Electronics,PCB Assembly,Rahul M,318,1490.38,473940.84,INR,Closed,2025-09-13,2025-09-15
+PO100472,2025-09-01,Pune Plant,Kaveri Circuits,Electronics,Microcontroller Unit,Vikram R,423,334.68,141569.64,INR,Closed,2025-10-10,2025-10-19
+PO100146,2025-09-02,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Rahul M,385,5020.23,1932788.55,INR,Closed,2025-09-26,2025-09-24
+PO100327,2025-09-02,Corporate HQ,Insight Advisory,Professional Services,Consulting Hours,Vikram R,87,4547.6,395641.2,INR,Closed,2025-10-01,2025-10-01
+PO100159,2025-09-03,Bengaluru R&D,Precision Tools Co,MRO,Safety Gloves (box),Rahul M,447,640.07,286111.29,INR,Approved,2025-09-15,
+PO100308,2025-09-03,Chennai Plant,Insight Advisory,Professional Services,Consulting Hours,Vikram R,307,4399.95,1350784.65,INR,Closed,2025-10-09,2025-10-17
+PO100378,2025-09-03,Chennai Plant,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Anitha K,185,4776.1,883578.5,INR,Closed,2025-10-09,2025-10-09
+PO100003,2025-09-05,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Priya S,296,9500.02,2812005.92,INR,Closed,2025-09-23,2025-09-24
+PO100307,2025-09-05,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Priya S,139,9326.8,1296425.2,INR,Open,2025-10-17,
+PO100567,2025-09-06,Corporate HQ,Sterling Industrial,MRO,Safety Gloves (box),Deepa N,267,666.1,177848.7,INR,Closed,2025-09-19,2025-09-27
+PO100099,2025-09-07,Corporate HQ,Sterling Industrial,MRO,Lubricant Drum,Priya S,49,9069.6,444410.4,INR,Closed,2025-10-15,2025-10-12
+PO100101,2025-09-07,Bengaluru R&D,Precision Tools Co,MRO,Safety Gloves (box),Rahul M,391,666.01,260409.91,INR,Closed,2025-10-06,2025-10-01
+PO100240,2025-09-07,Corporate HQ,Vector Electronics,Electronics,PCB Assembly,Rahul M,272,1361.01,370194.72,INR,Open,2025-10-02,
+PO100399,2025-09-07,Bengaluru R&D,Sterling Industrial,MRO,Lubricant Drum,Rahul M,474,8752.98,4148912.52,INR,Cancelled,2025-10-03,
+PO100511,2025-09-07,Chennai Plant,Vector Electronics,Electronics,Sensor Module,Vikram R,388,851.97,330564.36,INR,Approved,2025-10-20,
+PO100583,2025-09-07,Pune Plant,Bluewave Freight,Logistics,Inbound Freight,Deepa N,34,35906.86,1220833.24,INR,Closed,2025-10-05,2025-10-11
+PO100422,2025-09-11,Bengaluru R&D,Ampere Components,Electronics,Microcontroller Unit,Deepa N,253,351.17,88846.01,INR,Approved,2025-09-26,
+PO100522,2025-09-11,Bengaluru R&D,Bluewave Freight,Logistics,Inbound Freight,Vikram R,30,35634.55,1069036.5,INR,Cancelled,2025-10-01,
+PO100189,2025-09-12,Chennai Plant,Orbit IT Solutions,IT Hardware,Monitor 27in,Rahul M,31,18710.11,580013.41,INR,Closed,2025-10-01,2025-10-02
+PO100341,2025-09-12,Bengaluru R&D,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Vikram R,205,5093.86,1044241.3,INR,Closed,2025-10-16,2025-10-15
+PO100046,2025-09-13,Chennai Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Anitha K,135,7986.69,1078203.15,INR,Closed,2025-10-09,2025-10-09
+PO100114,2025-09-13,Corporate HQ,Bluewave Freight,Logistics,Inbound Freight,Rahul M,40,36498.94,1459957.6,INR,Closed,2025-10-19,2025-10-30
+PO100284,2025-09-13,Pune Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Vikram R,274,8811.48,2414345.52,INR,Approved,2025-10-24,
+PO100305,2025-09-13,Pune Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Anitha K,462,9833.58,4543113.96,INR,Closed,2025-10-20,2025-10-22
+PO100358,2025-09-13,Corporate HQ,Orbit IT Solutions,IT Hardware,Monitor 27in,Vikram R,3,17763.38,53290.14,INR,Closed,2025-10-18,2025-10-19
+PO100049,2025-09-14,Corporate HQ,Insight Advisory,Professional Services,Audit Services,Deepa N,32,233220.47,7463055.04,INR,Closed,2025-09-30,2025-10-11
+PO100082,2025-09-17,Bengaluru R&D,Precision Tools Co,MRO,Bearing Set,Vikram R,236,2249.37,530851.32,INR,Closed,2025-09-24,2025-09-21
+PO100235,2025-09-17,Bengaluru R&D,Ampere Components,Electronics,PCB Assembly,Rahul M,175,1614.1,282467.5,INR,Approved,2025-11-01,
+PO100533,2025-09-18,Corporate HQ,SwiftMove Logistics,Logistics,Warehouse Handling,Priya S,19,16210.78,308004.82,INR,Approved,2025-10-05,
+PO100354,2025-09-19,Bengaluru R&D,SwiftMove Logistics,Logistics,Warehouse Handling,Deepa N,13,15210.12,197731.56,INR,Closed,2025-09-26,2025-10-08
+PO100484,2025-09-19,Bengaluru R&D,Insight Advisory,Professional Services,Audit Services,Anitha K,5,253727.86,1268639.3,INR,Closed,2025-10-16,2025-10-26
+PO100569,2025-09-19,Chennai Plant,Bluewave Freight,Logistics,Warehouse Handling,Vikram R,31,16024.87,496770.97,INR,Cancelled,2025-10-10,
+PO100039,2025-09-21,Chennai Plant,Bluewave Freight,Logistics,Inbound Freight,Deepa N,36,37692.48,1356929.28,INR,Open,2025-10-15,
+PO100086,2025-09-21,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Anitha K,195,8447.2,1647204.0,INR,Closed,2025-09-30,2025-10-05
+PO100201,2025-09-21,Pune Plant,SwiftMove Logistics,Logistics,Warehouse Handling,Anitha K,21,16216.1,340538.1,INR,Closed,2025-10-28,2025-11-03
+PO100458,2025-09-21,Corporate HQ,Vector Electronics,Electronics,PCB Assembly,Priya S,294,1323.28,389044.32,INR,Closed,2025-10-30,2025-10-31
+PO100167,2025-09-22,Pune Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Anitha K,31,22496.78,697400.18,INR,Open,2025-11-03,
+PO100357,2025-09-22,Bengaluru R&D,Sterling Industrial,MRO,Bearing Set,Priya S,112,2401.0,268912.0,INR,Open,2025-11-03,
+PO100286,2025-09-23,Pune Plant,Sterling Industrial,MRO,Bearing Set,Vikram R,281,2627.33,738279.73,INR,Approved,2025-10-01,
+PO100169,2025-09-24,Bengaluru R&D,Vector Electronics,Electronics,Sensor Module,Rahul M,114,814.32,92832.48,INR,Closed,2025-10-08,2025-10-13
+PO100137,2025-09-25,Bengaluru R&D,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Rahul M,250,5486.13,1371532.5,INR,Closed,2025-11-05,2025-11-02
+PO100320,2025-09-27,Corporate HQ,SwiftMove Logistics,Logistics,Inbound Freight,Vikram R,16,37891.42,606262.72,INR,Closed,2025-11-04,2025-11-10
+PO100233,2025-09-28,Bengaluru R&D,Bluewave Freight,Logistics,Warehouse Handling,Priya S,19,14664.75,278630.25,INR,Closed,2025-11-07,2025-11-14
+PO100026,2025-09-29,Corporate HQ,Ampere Components,Electronics,PCB Assembly,Deepa N,469,1451.15,680589.35,INR,Approved,2025-11-12,
+PO100157,2025-09-29,Bengaluru R&D,Sterling Industrial,MRO,Bearing Set,Vikram R,411,2609.15,1072360.65,INR,Open,2025-10-23,
+PO100268,2025-10-01,Pune Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Rahul M,187,5150.91,963220.17,INR,Open,2025-10-20,
+PO100051,2025-10-02,Pune Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Vikram R,63,8649.13,544895.19,INR,Closed,2025-11-06,2025-11-01
+PO100272,2025-10-02,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Rahul M,259,4916.16,1273285.44,INR,Approved,2025-10-12,
+PO100559,2025-10-02,Chennai Plant,Insight Advisory,Professional Services,Consulting Hours,Vikram R,106,4648.77,492769.62,INR,Closed,2025-10-28,2025-10-30
+PO100587,2025-10-02,Corporate HQ,Bluewave Freight,Logistics,Warehouse Handling,Anitha K,6,15990.55,95943.3,INR,Approved,2025-10-22,
+PO100089,2025-10-03,Pune Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Vikram R,39,19265.05,751336.95,INR,Closed,2025-10-22,2025-10-22
+PO100304,2025-10-03,Corporate HQ,Precision Tools Co,MRO,Bearing Set,Anitha K,270,2610.49,704832.3,INR,Closed,2025-10-25,2025-11-06
+PO100133,2025-10-04,Chennai Plant,Sterling Industrial,MRO,Lubricant Drum,Vikram R,112,10366.69,1161069.28,INR,Approved,2025-11-14,
+PO100453,2025-10-04,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Anitha K,35,22238.6,778351.0,INR,Closed,2025-10-19,2025-10-22
+PO100018,2025-10-05,Bengaluru R&D,Precision Tools Co,MRO,Lubricant Drum,Rahul M,475,8992.79,4271575.25,INR,Closed,2025-10-26,2025-11-06
+PO100178,2025-10-05,Chennai Plant,Sterling Industrial,MRO,Safety Gloves (box),Anitha K,406,691.86,280895.16,INR,Open,2025-10-21,
+PO100455,2025-10-05,Chennai Plant,Sterling Industrial,MRO,Bearing Set,Priya S,133,2498.67,332323.11,INR,Closed,2025-11-11,2025-11-06
+PO100504,2025-10-05,Chennai Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Rahul M,20,20630.88,412617.6,INR,Closed,2025-11-03,2025-11-07
+PO100463,2025-10-06,Corporate HQ,Bluewave Freight,Logistics,Inbound Freight,Rahul M,12,40050.04,480600.48,INR,Closed,2025-10-14,2025-10-11
+PO100547,2025-10-06,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Anitha K,59,7989.09,471356.31,INR,Closed,2025-11-01,2025-11-04
+PO100556,2025-10-06,Chennai Plant,Vector Electronics,Electronics,Sensor Module,Anitha K,60,797.07,47824.2,INR,Closed,2025-11-19,2025-11-24
+PO100194,2025-10-07,Chennai Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Deepa N,455,9285.98,4225120.9,INR,Approved,2025-11-14,
+PO100344,2025-10-07,Pune Plant,Nimbus Systems,IT Hardware,Monitor 27in,Priya S,34,18034.19,613162.46,INR,Closed,2025-11-07,2025-11-19
+PO100566,2025-10-07,Chennai Plant,Sterling Industrial,MRO,Bearing Set,Deepa N,140,2446.98,342577.2,INR,Closed,2025-10-24,2025-10-23
+PO100084,2025-10-08,Chennai Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Vikram R,287,5731.92,1645061.04,INR,Closed,2025-10-27,2025-11-06
+PO100115,2025-10-08,Bengaluru R&D,Nimbus Systems,IT Hardware,Network Switch,Vikram R,3,45300.83,135902.49,INR,Closed,2025-11-09,2025-11-12
+PO100593,2025-10-08,Pune Plant,Vector Electronics,Electronics,PCB Assembly,Rahul M,68,1547.84,105253.12,INR,Closed,2025-11-05,2025-11-01
+PO100060,2025-10-10,Corporate HQ,Precision Tools Co,MRO,Bearing Set,Priya S,171,2223.84,380276.64,INR,Closed,2025-11-07,2025-11-12
+PO100322,2025-10-10,Pune Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Rahul M,15,19041.86,285627.9,INR,Closed,2025-10-18,2025-10-26
+PO100546,2025-10-10,Corporate HQ,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Anitha K,151,5682.73,858092.23,INR,Approved,2025-11-24,
+PO100083,2025-10-12,Corporate HQ,Insight Advisory,Professional Services,Consulting Hours,Priya S,192,4811.04,923719.68,INR,Approved,2025-11-07,
+PO100130,2025-10-12,Chennai Plant,Bluewave Freight,Logistics,Inbound Freight,Vikram R,35,38124.96,1334373.6,INR,Open,2025-11-21,
+PO100440,2025-10-13,Corporate HQ,SwiftMove Logistics,Logistics,Warehouse Handling,Deepa N,7,14035.05,98245.35,INR,Cancelled,2025-10-30,
+PO100410,2025-10-14,Bengaluru R&D,Deccan Alloys,Raw Materials,Copper Wire Coil,Deepa N,323,9655.17,3118619.91,INR,Open,2025-10-25,
+PO100452,2025-10-14,Chennai Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Anitha K,140,5426.15,759661.0,INR,Closed,2025-11-26,2025-11-22
+PO100182,2025-10-15,Bengaluru R&D,Precision Tools Co,MRO,Bearing Set,Anitha K,408,2575.14,1050657.12,INR,Open,2025-11-08,
+PO100226,2025-10-15,Bengaluru R&D,Nimbus Systems,IT Hardware,Monitor 27in,Deepa N,13,18882.7,245475.1,INR,Closed,2025-11-14,2025-11-26
+PO100251,2025-10-15,Corporate HQ,Vector Electronics,Electronics,Sensor Module,Anitha K,181,771.19,139585.39,INR,Cancelled,2025-10-26,
+PO100348,2025-10-15,Bengaluru R&D,Bluewave Freight,Logistics,Inbound Freight,Priya S,38,35282.4,1340731.2,INR,Cancelled,2025-11-03,
+PO100438,2025-10-15,Chennai Plant,Sterling Industrial,MRO,Lubricant Drum,Priya S,243,10717.64,2604386.52,INR,Open,2025-11-27,
+PO100500,2025-10-15,Bengaluru R&D,Deccan Alloys,Raw Materials,Copper Wire Coil,Vikram R,252,8358.45,2106329.4,INR,Open,2025-11-02,
+PO100057,2025-10-16,Pune Plant,Bridgepoint Consulting,Professional Services,Audit Services,Deepa N,14,275410.51,3855747.14,INR,Closed,2025-11-05,2025-11-02
+PO100450,2025-10-16,Bengaluru R&D,Ampere Components,Electronics,PCB Assembly,Anitha K,434,1555.25,674978.5,INR,Approved,2025-10-29,
+PO100109,2025-10-17,Chennai Plant,Ampere Components,Electronics,Microcontroller Unit,Deepa N,347,313.87,108912.89,INR,Closed,2025-11-25,2025-11-20
+PO100538,2025-10-18,Pune Plant,Vector Electronics,Electronics,Microcontroller Unit,Rahul M,219,305.83,66976.77,INR,Closed,2025-11-08,2025-11-03
+PO100066,2025-10-19,Corporate HQ,Kaveri Circuits,Electronics,Sensor Module,Deepa N,71,730.71,51880.41,INR,Closed,2025-11-05,2025-11-16
+PO100390,2025-10-19,Pune Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Rahul M,167,8887.38,1484192.46,INR,Open,2025-11-27,
+PO100232,2025-10-21,Chennai Plant,Sterling Industrial,MRO,Bearing Set,Vikram R,302,2239.01,676181.02,INR,Approved,2025-11-14,
+PO100434,2025-10-21,Corporate HQ,Precision Tools Co,MRO,Bearing Set,Rahul M,353,2164.03,763902.59,INR,Closed,2025-11-10,2025-11-21
+PO100070,2025-10-22,Chennai Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Rahul M,29,20895.09,605957.61,INR,Approved,2025-11-17,
+PO100170,2025-10-22,Bengaluru R&D,Nimbus Systems,IT Hardware,Laptop,Priya S,36,78827.93,2837805.48,INR,Closed,2025-12-02,2025-12-09
+PO100406,2025-10-22,Pune Plant,Kaveri Circuits,Electronics,Microcontroller Unit,Deepa N,210,323.19,67869.9,INR,Closed,2025-11-19,2025-11-19
+PO100019,2025-10-23,Chennai Plant,Nimbus Systems,IT Hardware,Laptop,Anitha K,15,67966.7,1019500.5,INR,Closed,2025-11-30,2025-11-25
+PO100155,2025-10-23,Pune Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Priya S,34,23388.34,795203.56,INR,Closed,2025-11-24,2025-11-24
+PO100528,2025-10-23,Pune Plant,Kaveri Circuits,Electronics,Sensor Module,Anitha K,497,776.23,385786.31,INR,Closed,2025-11-18,2025-11-13
+PO100148,2025-10-25,Corporate HQ,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Rahul M,12,9354.47,112253.64,INR,Open,2025-11-28,
+PO100254,2025-10-25,Pune Plant,Ampere Components,Electronics,Sensor Module,Rahul M,202,810.0,163620.0,INR,Closed,2025-12-08,2025-12-18
+PO100478,2025-10-25,Bengaluru R&D,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Deepa N,325,5161.38,1677448.5,INR,Closed,2025-11-05,2025-11-14
+PO100238,2025-10-27,Pune Plant,Sterling Industrial,MRO,Safety Gloves (box),Rahul M,201,656.63,131982.63,INR,Approved,2025-12-08,
+PO100064,2025-10-28,Bengaluru R&D,Nimbus Systems,IT Hardware,Laptop,Vikram R,29,74540.24,2161666.96,INR,Open,2025-11-12,
+PO100076,2025-10-28,Chennai Plant,Nimbus Systems,IT Hardware,Laptop,Anitha K,20,65676.09,1313521.8,INR,Closed,2025-11-16,2025-11-24
+PO100382,2025-10-28,Corporate HQ,SwiftMove Logistics,Logistics,Warehouse Handling,Rahul M,6,15648.12,93888.72,INR,Closed,2025-11-26,2025-12-06
+PO100474,2025-10-28,Chennai Plant,Bluewave Freight,Logistics,Inbound Freight,Priya S,24,42194.68,1012672.32,INR,Open,2025-11-20,
+PO100165,2025-11-01,Chennai Plant,Bluewave Freight,Logistics,Warehouse Handling,Priya S,5,14095.71,70478.55,INR,Open,2025-12-01,
+PO100495,2025-11-01,Chennai Plant,Vector Electronics,Electronics,Sensor Module,Priya S,404,823.01,332496.04,INR,Closed,2025-12-12,2025-12-17
+PO100091,2025-11-02,Corporate HQ,Sterling Industrial,MRO,Safety Gloves (box),Vikram R,265,726.35,192482.75,INR,Closed,2025-12-07,2025-12-06
+PO100150,2025-11-03,Bengaluru R&D,Sterling Industrial,MRO,Bearing Set,Priya S,257,2400.34,616887.38,INR,Closed,2025-12-06,2025-12-06
+PO100568,2025-11-03,Pune Plant,Sterling Industrial,MRO,Safety Gloves (box),Priya S,81,618.86,50127.66,INR,Closed,2025-11-10,2025-11-16
+PO100376,2025-11-04,Chennai Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Deepa N,211,5394.13,1138161.43,INR,Closed,2025-11-18,2025-11-16
+PO100415,2025-11-04,Chennai Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Vikram R,24,19191.32,460591.68,INR,Open,2025-11-28,
+PO100518,2025-11-04,Pune Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Vikram R,79,5368.82,424136.78,INR,Open,2025-11-27,
+PO100521,2025-11-04,Corporate HQ,Sterling Industrial,MRO,Bearing Set,Priya S,483,2429.74,1173564.42,INR,Approved,2025-12-12,
+PO100067,2025-11-05,Chennai Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Anitha K,9,21430.77,192876.93,INR,Closed,2025-11-27,2025-12-02
+PO100303,2025-11-05,Pune Plant,SwiftMove Logistics,Logistics,Inbound Freight,Rahul M,37,39505.45,1461701.65,INR,Open,2025-12-05,
+PO100184,2025-11-06,Pune Plant,Orbit IT Solutions,IT Hardware,Monitor 27in,Vikram R,16,18183.07,290929.12,INR,Open,2025-12-07,
+PO100545,2025-11-06,Corporate HQ,Insight Advisory,Professional Services,Consulting Hours,Priya S,399,4131.79,1648584.21,INR,Approved,2025-12-09,
+PO100111,2025-11-07,Chennai Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Rahul M,24,19323.71,463769.04,INR,Closed,2025-12-12,2025-12-08
+PO100439,2025-11-07,Bengaluru R&D,SwiftMove Logistics,Logistics,Inbound Freight,Anitha K,4,35703.22,142812.88,INR,Closed,2025-12-02,2025-12-01
+PO100326,2025-11-09,Chennai Plant,Precision Tools Co,MRO,Safety Gloves (box),Rahul M,452,604.99,273455.48,INR,Open,2025-12-05,
+PO100535,2025-11-09,Corporate HQ,Insight Advisory,Professional Services,Consulting Hours,Vikram R,438,4241.0,1857558.0,INR,Approved,2025-12-17,
+PO100219,2025-11-10,Chennai Plant,Ampere Components,Electronics,Microcontroller Unit,Anitha K,441,357.08,157472.28,INR,Approved,2025-12-07,
+PO100479,2025-11-10,Pune Plant,Orbit IT Solutions,IT Hardware,Monitor 27in,Vikram R,21,17363.95,364642.95,INR,Open,2025-12-17,
+PO100239,2025-11-12,Chennai Plant,Bridgepoint Consulting,Professional Services,Audit Services,Rahul M,40,274453.42,10978136.8,INR,Closed,2025-12-26,2026-01-06
+PO100596,2025-11-12,Chennai Plant,Ampere Components,Electronics,PCB Assembly,Anitha K,169,1621.82,274087.58,INR,Closed,2025-12-12,2025-12-14
+PO100347,2025-11-13,Corporate HQ,Sterling Industrial,MRO,Lubricant Drum,Deepa N,202,9415.47,1901924.94,INR,Cancelled,2025-12-08,
+PO100362,2025-11-13,Pune Plant,Precision Tools Co,MRO,Lubricant Drum,Priya S,361,9536.71,3442752.31,INR,Approved,2025-11-23,
+PO100234,2025-11-14,Corporate HQ,Precision Tools Co,MRO,Bearing Set,Deepa N,163,2257.26,367933.38,INR,Approved,2025-12-10,
+PO100110,2025-11-15,Corporate HQ,Bridgepoint Consulting,Professional Services,Consulting Hours,Vikram R,400,4662.39,1864956.0,INR,Approved,2025-12-21,
+PO100585,2025-11-15,Corporate HQ,Deccan Alloys,Raw Materials,Copper Wire Coil,Deepa N,409,8646.0,3536214.0,INR,Closed,2025-12-22,2026-01-02
+PO100202,2025-11-18,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Vikram R,293,5697.38,1669332.34,INR,Approved,2025-12-23,
+PO100325,2025-11-18,Bengaluru R&D,Kaveri Circuits,Electronics,Sensor Module,Priya S,118,801.39,94564.02,INR,Approved,2025-12-08,
+PO100488,2025-11-18,Corporate HQ,Nimbus Systems,IT Hardware,Monitor 27in,Deepa N,30,19870.47,596114.1,INR,Open,2025-12-09,
+PO100421,2025-11-19,Bengaluru R&D,Ampere Components,Electronics,Sensor Module,Vikram R,405,719.53,291409.65,INR,Approved,2025-12-02,
+PO100427,2025-11-20,Chennai Plant,SwiftMove Logistics,Logistics,Warehouse Handling,Vikram R,37,15432.27,570993.99,INR,Open,2025-12-25,
+PO100508,2025-11-20,Pune Plant,Sterling Industrial,MRO,Lubricant Drum,Anitha K,494,9356.63,4622175.22,INR,Open,2025-12-26,
+PO100558,2025-11-21,Bengaluru R&D,Precision Tools Co,MRO,Safety Gloves (box),Vikram R,73,721.82,52692.86,INR,Open,2025-12-27,
+PO100460,2025-11-22,Chennai Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Rahul M,9,19243.89,173195.01,INR,Open,2025-12-27,
+PO100009,2025-11-23,Bengaluru R&D,Precision Tools Co,MRO,Safety Gloves (box),Rahul M,191,609.03,116324.73,INR,Closed,2025-12-07,2025-12-08
+PO100260,2025-11-23,Pune Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Anitha K,137,9855.88,1350255.56,INR,Closed,2025-12-25,2025-12-23
+PO100493,2025-11-23,Bengaluru R&D,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Vikram R,25,4906.18,122654.5,INR,Open,2025-12-07,
+PO100314,2025-11-24,Chennai Plant,Bridgepoint Consulting,Professional Services,Audit Services,Vikram R,1,226415.75,226415.75,INR,Closed,2025-12-21,2025-12-26
+PO100365,2025-11-24,Chennai Plant,Sterling Industrial,MRO,Safety Gloves (box),Priya S,86,689.14,59266.04,INR,Closed,2025-12-28,2026-01-04
+PO100252,2025-11-26,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Laptop,Rahul M,19,70256.55,1334874.45,INR,Closed,2025-12-30,2025-12-25
+PO100300,2025-11-26,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Priya S,179,9037.15,1617649.85,INR,Approved,2025-12-27,
+PO100598,2025-11-26,Corporate HQ,Kaveri Circuits,Electronics,Microcontroller Unit,Deepa N,16,291.83,4669.28,INR,Closed,2025-12-27,2025-12-27
+PO100402,2025-11-27,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Vikram R,348,9001.73,3132602.04,INR,Open,2025-12-30,
+PO100339,2025-11-29,Pune Plant,Precision Tools Co,MRO,Bearing Set,Priya S,449,2540.98,1140900.02,INR,Closed,2026-01-08,2026-01-10
+PO100095,2025-11-30,Chennai Plant,Insight Advisory,Professional Services,Consulting Hours,Anitha K,462,4860.91,2245740.42,INR,Approved,2026-01-04,
+PO100387,2025-11-30,Pune Plant,Ampere Components,Electronics,PCB Assembly,Priya S,224,1436.05,321675.2,INR,Closed,2025-12-26,2025-12-31
+PO100016,2025-12-02,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Vikram R,31,20340.76,630563.56,INR,Closed,2025-12-18,2025-12-23
+PO100369,2025-12-03,Chennai Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Deepa N,16,20422.55,326760.8,INR,Closed,2026-01-02,2026-01-06
+PO100269,2025-12-04,Pune Plant,Precision Tools Co,MRO,Lubricant Drum,Anitha K,131,10130.27,1327065.37,INR,Closed,2025-12-11,2025-12-20
+PO100395,2025-12-04,Chennai Plant,Sterling Industrial,MRO,Bearing Set,Vikram R,80,2163.73,173098.4,INR,Closed,2025-12-28,2026-01-08
+PO100465,2025-12-04,Pune Plant,Sterling Industrial,MRO,Bearing Set,Deepa N,129,2194.76,283124.04,INR,Closed,2026-01-03,2026-01-13
+PO100274,2025-12-05,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Priya S,6,22352.48,134114.88,INR,Cancelled,2026-01-02,
+PO100525,2025-12-05,Pune Plant,Vector Electronics,Electronics,Sensor Module,Deepa N,252,864.13,217760.76,INR,Closed,2026-01-11,2026-01-21
+PO100033,2025-12-06,Corporate HQ,Sterling Industrial,MRO,Bearing Set,Anitha K,93,2682.65,249486.45,INR,Closed,2025-12-27,2026-01-04
+PO100120,2025-12-07,Bengaluru R&D,Ampere Components,Electronics,PCB Assembly,Anitha K,126,1500.39,189049.14,INR,Closed,2025-12-16,2025-12-11
+PO100037,2025-12-10,Corporate HQ,Deccan Alloys,Raw Materials,Copper Wire Coil,Priya S,368,8553.17,3147566.56,INR,Closed,2026-01-03,2026-01-03
+PO100209,2025-12-10,Pune Plant,Nimbus Systems,IT Hardware,Monitor 27in,Deepa N,18,17363.54,312543.72,INR,Open,2025-12-25,
+PO100010,2025-12-11,Corporate HQ,Precision Tools Co,MRO,Bearing Set,Deepa N,51,2247.84,114639.84,INR,Closed,2026-01-12,2026-01-11
+PO100088,2025-12-11,Pune Plant,Bluewave Freight,Logistics,Inbound Freight,Deepa N,12,34272.78,411273.36,INR,Approved,2026-01-06,
+PO100373,2025-12-11,Pune Plant,SwiftMove Logistics,Logistics,Inbound Freight,Deepa N,18,38680.85,696255.3,INR,Closed,2025-12-25,2025-12-27
+PO100381,2025-12-11,Chennai Plant,Precision Tools Co,MRO,Safety Gloves (box),Rahul M,279,696.43,194303.97,INR,Open,2025-12-22,
+PO100557,2025-12-12,Pune Plant,Ampere Components,Electronics,PCB Assembly,Anitha K,308,1395.15,429706.2,INR,Closed,2026-01-09,2026-01-21
+PO100319,2025-12-13,Pune Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Rahul M,114,8994.96,1025425.44,INR,Closed,2025-12-31,2026-01-06
+PO100486,2025-12-13,Chennai Plant,Precision Tools Co,MRO,Bearing Set,Rahul M,261,2234.48,583199.28,INR,Approved,2026-01-27,
+PO100047,2025-12-14,Chennai Plant,Vector Electronics,Electronics,Microcontroller Unit,Anitha K,345,302.15,104241.75,INR,Open,2026-01-22,
+PO100052,2025-12-14,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Priya S,469,5292.27,2482074.63,INR,Closed,2026-01-23,2026-02-02
+PO100290,2025-12-14,Chennai Plant,Precision Tools Co,MRO,Safety Gloves (box),Vikram R,291,657.53,191341.23,INR,Open,2025-12-28,
+PO100517,2025-12-14,Pune Plant,Insight Advisory,Professional Services,Consulting Hours,Rahul M,445,4939.68,2198157.6,INR,Closed,2026-01-03,2026-01-02
+PO100584,2025-12-14,Bengaluru R&D,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Anitha K,21,5159.09,108340.89,INR,Closed,2026-01-28,2026-02-09
+PO100078,2025-12-15,Pune Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Vikram R,44,8317.3,365961.2,INR,Closed,2026-01-03,2026-01-04
+PO100104,2025-12-15,Chennai Plant,Orbit IT Solutions,IT Hardware,Monitor 27in,Priya S,11,17243.76,189681.36,INR,Closed,2026-01-09,2026-01-09
+PO100506,2025-12-15,Pune Plant,Precision Tools Co,MRO,Bearing Set,Rahul M,345,2332.08,804567.6,INR,Approved,2026-01-18,
+PO100027,2025-12-18,Pune Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Rahul M,19,9609.75,182585.25,INR,Open,2026-01-05,
+PO100112,2025-12-18,Pune Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Priya S,6,19150.7,114904.2,INR,Approved,2026-01-26,
+PO100166,2025-12-18,Pune Plant,Orbit IT Solutions,IT Hardware,Laptop,Anitha K,31,72477.26,2246795.06,INR,Closed,2026-01-03,2026-01-11
+PO100448,2025-12-18,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Monitor 27in,Anitha K,18,20397.29,367151.22,INR,Closed,2026-01-22,2026-01-20
+PO100035,2025-12-19,Chennai Plant,Kaveri Circuits,Electronics,Microcontroller Unit,Priya S,42,295.94,12429.48,INR,Cancelled,2026-01-09,
+PO100377,2025-12-19,Chennai Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Priya S,373,9505.86,3545685.78,INR,Closed,2026-01-10,2026-01-15
+PO100572,2025-12-19,Pune Plant,Ampere Components,Electronics,Sensor Module,Priya S,229,861.31,197239.99,INR,Closed,2026-02-01,2026-01-30
+PO100237,2025-12-21,Corporate HQ,Orbit IT Solutions,IT Hardware,Monitor 27in,Priya S,28,18235.34,510589.52,INR,Closed,2026-01-19,2026-01-25
+PO100418,2025-12-21,Pune Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Anitha K,18,5181.77,93271.86,INR,Open,2026-01-09,
+PO100497,2025-12-23,Chennai Plant,Precision Tools Co,MRO,Bearing Set,Priya S,53,2236.47,118532.91,INR,Open,2026-01-05,
+PO100555,2025-12-23,Pune Plant,Bridgepoint Consulting,Professional Services,Consulting Hours,Vikram R,360,4168.54,1500674.4,INR,Closed,2026-01-19,2026-01-19
+PO100342,2025-12-24,Corporate HQ,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Priya S,276,8505.45,2347504.2,INR,Closed,2026-01-05,2026-01-09
+PO100469,2025-12-24,Pune Plant,Insight Advisory,Professional Services,Consulting Hours,Priya S,79,4625.6,365422.4,INR,Closed,2026-01-03,2026-01-11
+PO100294,2025-12-25,Chennai Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Anitha K,495,8611.07,4262479.65,INR,Closed,2026-02-01,2026-02-07
+PO100346,2025-12-25,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Deepa N,335,5244.44,1756887.4,INR,Closed,2026-01-06,2026-01-14
+PO100548,2025-12-26,Corporate HQ,Deccan Alloys,Raw Materials,Copper Wire Coil,Vikram R,228,9408.55,2145149.4,INR,Closed,2026-01-19,2026-01-24
+PO100340,2025-12-27,Pune Plant,Bridgepoint Consulting,Professional Services,Consulting Hours,Vikram R,96,4855.22,466101.12,INR,Open,2026-01-18,
+PO100116,2025-12-28,Corporate HQ,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Deepa N,34,5407.95,183870.3,INR,Cancelled,2026-01-27,
+PO100498,2025-12-28,Corporate HQ,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Rahul M,64,5480.98,350782.72,INR,Closed,2026-01-24,2026-02-05
+PO100100,2025-12-30,Corporate HQ,Sterling Industrial,MRO,Lubricant Drum,Anitha K,56,10019.26,561078.56,INR,Open,2026-01-31,
+PO100117,2025-12-31,Pune Plant,Nimbus Systems,IT Hardware,Network Switch,Anitha K,26,50992.47,1325804.22,INR,Closed,2026-01-30,2026-02-05
+PO100092,2026-01-01,Bengaluru R&D,Sterling Industrial,MRO,Lubricant Drum,Anitha K,443,10274.42,4551568.06,INR,Open,2026-01-15,
+PO100413,2026-01-01,Bengaluru R&D,Nimbus Systems,IT Hardware,Laptop,Deepa N,30,66551.04,1996531.2,INR,Closed,2026-01-22,2026-01-27
+PO100443,2026-01-01,Pune Plant,Precision Tools Co,MRO,Safety Gloves (box),Vikram R,72,723.09,52062.48,INR,Closed,2026-01-18,2026-01-14
+PO100462,2026-01-01,Pune Plant,Bluewave Freight,Logistics,Inbound Freight,Vikram R,15,40658.63,609879.45,INR,Closed,2026-02-15,2026-02-21
+PO100188,2026-01-02,Pune Plant,Precision Tools Co,MRO,Bearing Set,Vikram R,54,2443.09,131926.86,INR,Open,2026-01-31,
+PO100356,2026-01-02,Bengaluru R&D,Vector Electronics,Electronics,Microcontroller Unit,Vikram R,141,309.47,43635.27,INR,Closed,2026-01-17,2026-01-29
+PO100152,2026-01-03,Bengaluru R&D,Kaveri Circuits,Electronics,Microcontroller Unit,Vikram R,114,338.5,38589.0,INR,Closed,2026-02-11,2026-02-17
+PO100217,2026-01-03,Corporate HQ,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Rahul M,313,4940.18,1546276.34,INR,Closed,2026-01-24,2026-02-02
+PO100256,2026-01-03,Bengaluru R&D,SwiftMove Logistics,Logistics,Inbound Freight,Priya S,18,40352.44,726343.92,INR,Closed,2026-02-03,2026-02-02
+PO100331,2026-01-05,Chennai Plant,Sterling Industrial,MRO,Lubricant Drum,Anitha K,266,10738.04,2856318.64,INR,Closed,2026-02-14,2026-02-24
+PO100186,2026-01-06,Corporate HQ,SwiftMove Logistics,Logistics,Warehouse Handling,Rahul M,32,14644.62,468627.84,INR,Closed,2026-01-18,2026-01-28
+PO100588,2026-01-06,Bengaluru R&D,Sterling Industrial,MRO,Bearing Set,Rahul M,41,2340.45,95958.45,INR,Closed,2026-02-08,2026-02-19
+PO100317,2026-01-07,Bengaluru R&D,Precision Tools Co,MRO,Lubricant Drum,Rahul M,371,9597.08,3560516.68,INR,Closed,2026-01-31,2026-02-11
+PO100480,2026-01-07,Pune Plant,Kaveri Circuits,Electronics,Microcontroller Unit,Anitha K,338,302.36,102197.68,INR,Open,2026-01-29,
+PO100090,2026-01-08,Chennai Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Anitha K,35,20405.0,714175.0,INR,Approved,2026-02-11,
+PO100229,2026-01-08,Corporate HQ,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Vikram R,44,5373.18,236419.92,INR,Closed,2026-02-06,2026-02-02
+PO100168,2026-01-09,Corporate HQ,Vector Electronics,Electronics,Microcontroller Unit,Anitha K,36,346.2,12463.2,INR,Closed,2026-02-03,2026-02-13
+PO100007,2026-01-11,Corporate HQ,Kaveri Circuits,Electronics,PCB Assembly,Deepa N,303,1556.72,471686.16,INR,Closed,2026-02-07,2026-02-13
+PO100228,2026-01-11,Pune Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Anitha K,21,21170.3,444576.3,INR,Approved,2026-02-05,
+PO100473,2026-01-11,Corporate HQ,Precision Tools Co,MRO,Lubricant Drum,Rahul M,108,9560.82,1032568.56,INR,Approved,2026-02-24,
+PO100267,2026-01-12,Pune Plant,Sterling Industrial,MRO,Lubricant Drum,Deepa N,143,9008.61,1288231.23,INR,Cancelled,2026-01-29,
+PO100468,2026-01-13,Chennai Plant,Bluewave Freight,Logistics,Warehouse Handling,Anitha K,36,15848.72,570553.92,INR,Closed,2026-01-28,2026-02-09
+PO100482,2026-01-13,Chennai Plant,Orbit IT Solutions,IT Hardware,Monitor 27in,Rahul M,18,16768.27,301828.86,INR,Approved,2026-01-20,
+PO100174,2026-01-15,Chennai Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Priya S,38,23214.43,882148.34,INR,Closed,2026-01-25,2026-02-05
+PO100050,2026-01-17,Pune Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Priya S,437,9493.78,4148781.86,INR,Approved,2026-01-25,
+PO100542,2026-01-17,Pune Plant,Kaveri Circuits,Electronics,PCB Assembly,Anitha K,204,1537.35,313619.4,INR,Closed,2026-02-19,2026-03-01
+PO100208,2026-01-18,Pune Plant,SwiftMove Logistics,Logistics,Warehouse Handling,Rahul M,12,13955.65,167467.8,INR,Closed,2026-02-05,2026-02-07
+PO100425,2026-01-19,Corporate HQ,Ampere Components,Electronics,PCB Assembly,Vikram R,283,1596.53,451817.99,INR,Closed,2026-02-15,2026-02-27
+PO100181,2026-01-20,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Network Switch,Rahul M,29,48161.11,1396672.19,INR,Closed,2026-02-06,2026-02-04
+PO100503,2026-01-20,Chennai Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Anitha K,186,4691.92,872697.12,INR,Open,2026-02-12,
+PO100190,2026-01-21,Pune Plant,Bluewave Freight,Logistics,Warehouse Handling,Priya S,37,14684.34,543320.58,INR,Approved,2026-03-02,
+PO100225,2026-01-21,Bengaluru R&D,Vector Electronics,Electronics,Microcontroller Unit,Vikram R,157,307.3,48246.1,INR,Open,2026-02-02,
+PO100337,2026-01-21,Corporate HQ,Orbit IT Solutions,IT Hardware,Network Switch,Rahul M,1,48199.84,48199.84,INR,Closed,2026-02-27,2026-03-11
+PO100287,2026-01-22,Corporate HQ,Sterling Industrial,MRO,Lubricant Drum,Vikram R,200,9811.9,1962380.0,INR,Closed,2026-02-24,2026-02-26
+PO100368,2026-01-23,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Laptop,Priya S,39,66394.56,2589387.84,INR,Closed,2026-01-30,2026-01-29
+PO100160,2026-01-24,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Monitor 27in,Anitha K,1,19325.22,19325.22,INR,Cancelled,2026-02-13,
+PO100489,2026-01-24,Corporate HQ,Ampere Components,Electronics,PCB Assembly,Deepa N,120,1339.42,160730.4,INR,Closed,2026-03-01,2026-03-04
+PO100002,2026-01-25,Bengaluru R&D,Sterling Industrial,MRO,Lubricant Drum,Vikram R,213,8744.73,1862627.49,INR,Closed,2026-02-15,2026-02-14
+PO100048,2026-01-26,Chennai Plant,SwiftMove Logistics,Logistics,Warehouse Handling,Deepa N,3,14800.13,44400.39,INR,Closed,2026-02-21,2026-02-23
+PO100071,2026-01-26,Corporate HQ,Deccan Alloys,Raw Materials,Aluminium Ingot,Vikram R,32,18900.83,604826.56,INR,Approved,2026-02-27,
+PO100316,2026-01-27,Bengaluru R&D,Kaveri Circuits,Electronics,Sensor Module,Vikram R,453,797.24,361149.72,INR,Closed,2026-03-13,2026-03-15
+PO100529,2026-01-28,Pune Plant,Precision Tools Co,MRO,Bearing Set,Deepa N,302,2517.59,760312.18,INR,Approved,2026-02-25,
+PO100139,2026-01-29,Bengaluru R&D,Sterling Industrial,MRO,Bearing Set,Rahul M,187,2665.41,498431.67,INR,Closed,2026-03-09,2026-03-09
+PO100255,2026-01-31,Pune Plant,SwiftMove Logistics,Logistics,Warehouse Handling,Rahul M,29,15438.96,447729.84,INR,Closed,2026-03-02,2026-03-09
+PO100536,2026-01-31,Chennai Plant,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Priya S,74,5797.45,429011.3,INR,Closed,2026-02-09,2026-02-09
+PO100098,2026-02-01,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Vikram R,384,5425.48,2083384.32,INR,Approved,2026-02-21,
+PO100367,2026-02-01,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Rahul M,38,21398.11,813128.18,INR,Closed,2026-02-13,2026-02-23
+PO100054,2026-02-02,Pune Plant,Sterling Industrial,MRO,Safety Gloves (box),Priya S,85,632.44,53757.4,INR,Open,2026-02-28,
+PO100096,2026-02-02,Corporate HQ,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Deepa N,433,5347.17,2315324.61,INR,Closed,2026-02-13,2026-02-13
+PO100058,2026-02-03,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Rahul M,429,5402.63,2317728.27,INR,Approved,2026-02-27,
+PO100136,2026-02-03,Chennai Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Vikram R,33,21099.5,696283.5,INR,Open,2026-02-28,
+PO100404,2026-02-03,Chennai Plant,Bluewave Freight,Logistics,Warehouse Handling,Deepa N,24,14376.22,345029.28,INR,Approved,2026-02-25,
+PO100020,2026-02-04,Bengaluru R&D,Ampere Components,Electronics,Sensor Module,Priya S,499,761.08,379778.92,INR,Cancelled,2026-03-05,
+PO100570,2026-02-04,Chennai Plant,Insight Advisory,Professional Services,Consulting Hours,Anitha K,483,4229.11,2042660.13,INR,Closed,2026-02-15,2026-02-20
+PO100187,2026-02-05,Bengaluru R&D,Sterling Industrial,MRO,Bearing Set,Deepa N,39,2517.81,98194.59,INR,Open,2026-03-13,
+PO100437,2026-02-05,Chennai Plant,Sterling Industrial,MRO,Bearing Set,Priya S,305,2676.68,816387.4,INR,Closed,2026-02-24,2026-02-21
+PO100171,2026-02-06,Pune Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Deepa N,4,22545.3,90181.2,INR,Open,2026-03-19,
+PO100193,2026-02-06,Corporate HQ,Vector Electronics,Electronics,Sensor Module,Priya S,77,745.59,57410.43,INR,Closed,2026-02-15,2026-02-15
+PO100532,2026-02-06,Chennai Plant,Vector Electronics,Electronics,Sensor Module,Anitha K,299,836.87,250224.13,INR,Closed,2026-03-01,2026-03-08
+PO100594,2026-02-07,Pune Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Rahul M,128,8488.78,1086563.84,INR,Open,2026-02-26,
+PO100125,2026-02-08,Corporate HQ,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Deepa N,292,5431.38,1585962.96,INR,Closed,2026-02-27,2026-02-28
+PO100245,2026-02-08,Bengaluru R&D,Bridgepoint Consulting,Professional Services,Audit Services,Rahul M,28,269363.0,7542164.0,INR,Open,2026-02-18,
+PO100553,2026-02-08,Corporate HQ,SwiftMove Logistics,Logistics,Inbound Freight,Rahul M,20,42318.07,846361.4,INR,Open,2026-02-19,
+PO100015,2026-02-09,Bengaluru R&D,Nimbus Systems,IT Hardware,Laptop,Vikram R,25,67153.04,1678826.0,INR,Cancelled,2026-03-04,
+PO100445,2026-02-09,Pune Plant,Insight Advisory,Professional Services,Audit Services,Anitha K,11,262985.08,2892835.88,INR,Open,2026-03-06,
+PO100265,2026-02-10,Corporate HQ,Precision Tools Co,MRO,Lubricant Drum,Anitha K,434,9106.33,3952147.22,INR,Closed,2026-03-22,2026-03-30
+PO100432,2026-02-10,Corporate HQ,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Priya S,272,5049.82,1373551.04,INR,Open,2026-03-21,
+PO100180,2026-02-11,Pune Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Vikram R,50,8673.0,433650.0,INR,Open,2026-03-09,
+PO100200,2026-02-11,Chennai Plant,Insight Advisory,Professional Services,Consulting Hours,Vikram R,453,4419.36,2001970.08,INR,Open,2026-02-26,
+PO100336,2026-02-12,Bengaluru R&D,SwiftMove Logistics,Logistics,Inbound Freight,Vikram R,3,41795.23,125385.69,INR,Closed,2026-02-22,2026-03-06
+PO100400,2026-02-12,Bengaluru R&D,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Vikram R,174,5741.69,999054.06,INR,Closed,2026-03-16,2026-03-19
+PO100079,2026-02-14,Pune Plant,Coastal Metals Ltd,Raw Materials,Cold Rolled Steel Sheet,Vikram R,263,5377.95,1414400.85,INR,Closed,2026-03-07,2026-03-03
+PO100539,2026-02-15,Chennai Plant,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Vikram R,4,20958.35,83833.4,INR,Open,2026-02-24,
+PO100259,2026-02-16,Bengaluru R&D,Vector Electronics,Electronics,Sensor Module,Vikram R,450,850.11,382549.5,INR,Closed,2026-03-12,2026-03-18
+PO100279,2026-02-16,Pune Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Vikram R,481,9507.01,4572871.81,INR,Approved,2026-03-20,
+PO100142,2026-02-17,Bengaluru R&D,SwiftMove Logistics,Logistics,Warehouse Handling,Deepa N,15,16614.94,249224.1,INR,Closed,2026-03-04,2026-02-28
+PO100537,2026-02-17,Bengaluru R&D,Deccan Alloys,Raw Materials,Copper Wire Coil,Rahul M,96,8137.48,781198.08,INR,Closed,2026-03-06,2026-03-07
+PO100540,2026-02-19,Chennai Plant,Ampere Components,Electronics,Sensor Module,Deepa N,182,815.29,148382.78,INR,Approved,2026-03-30,
+PO100505,2026-02-20,Chennai Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Rahul M,37,22390.81,828459.97,INR,Approved,2026-03-14,
+PO100581,2026-02-21,Chennai Plant,Orbit IT Solutions,IT Hardware,Laptop,Vikram R,10,75239.02,752390.2,INR,Open,2026-03-16,
+PO100312,2026-02-22,Corporate HQ,Deccan Alloys,Raw Materials,Cold Rolled Steel Sheet,Vikram R,175,5735.78,1003761.5,INR,Closed,2026-03-14,2026-03-09
+PO100510,2026-02-22,Bengaluru R&D,Sterling Industrial,MRO,Bearing Set,Deepa N,215,2324.28,499720.2,INR,Cancelled,2026-03-31,
+PO100156,2026-02-23,Corporate HQ,SwiftMove Logistics,Logistics,Warehouse Handling,Anitha K,36,15878.33,571619.88,INR,Closed,2026-03-11,2026-03-19
+PO100222,2026-02-23,Chennai Plant,SwiftMove Logistics,Logistics,Inbound Freight,Deepa N,40,36421.85,1456874.0,INR,Open,2026-03-19,
+PO100176,2026-02-24,Corporate HQ,Sterling Industrial,MRO,Safety Gloves (box),Priya S,251,615.36,154455.36,INR,Open,2026-03-12,
+PO100323,2026-02-24,Corporate HQ,Vector Electronics,Electronics,Microcontroller Unit,Anitha K,152,309.01,46969.52,INR,Closed,2026-04-03,2026-04-03
+PO100123,2026-02-25,Corporate HQ,SwiftMove Logistics,Logistics,Inbound Freight,Deepa N,36,41662.78,1499860.08,INR,Open,2026-04-11,
+PO100433,2026-02-26,Chennai Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Priya S,430,8085.76,3476876.8,INR,Open,2026-04-09,
+PO100000,2026-02-28,Pune Plant,Ampere Components,Electronics,Microcontroller Unit,Priya S,34,293.1,9965.4,INR,Closed,2026-04-10,2026-04-06
+PO100198,2026-03-01,Bengaluru R&D,Bridgepoint Consulting,Professional Services,Audit Services,Vikram R,7,250889.9,1756229.3,INR,Closed,2026-03-31,2026-03-29
+PO100127,2026-03-02,Chennai Plant,Bluewave Freight,Logistics,Inbound Freight,Anitha K,29,35666.27,1034321.83,INR,Closed,2026-03-15,2026-03-11
+PO100366,2026-03-02,Corporate HQ,SwiftMove Logistics,Logistics,Inbound Freight,Priya S,34,38600.16,1312405.44,INR,Closed,2026-03-27,2026-03-22
+PO100423,2026-03-03,Corporate HQ,Vector Electronics,Electronics,Microcontroller Unit,Vikram R,20,354.0,7080.0,INR,Open,2026-03-22,
+PO100042,2026-03-04,Bengaluru R&D,Vector Electronics,Electronics,PCB Assembly,Rahul M,429,1512.38,648811.02,INR,Closed,2026-04-11,2026-04-18
+PO100321,2026-03-04,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Priya S,385,4697.66,1808599.1,INR,Open,2026-04-05,
+PO100494,2026-03-04,Pune Plant,Nimbus Systems,IT Hardware,Laptop,Vikram R,5,74680.04,373400.2,INR,Closed,2026-04-07,2026-04-10
+PO100143,2026-03-05,Pune Plant,Ampere Components,Electronics,Microcontroller Unit,Rahul M,293,340.24,99690.32,INR,Closed,2026-03-22,2026-03-25
+PO100393,2026-03-05,Corporate HQ,Bridgepoint Consulting,Professional Services,Audit Services,Vikram R,25,276579.9,6914497.5,INR,Approved,2026-03-15,
+PO100385,2026-03-06,Corporate HQ,SwiftMove Logistics,Logistics,Warehouse Handling,Priya S,26,16119.03,419094.78,INR,Approved,2026-04-03,
+PO100386,2026-03-06,Chennai Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Anitha K,39,23077.1,900006.9,INR,Open,2026-04-09,
+PO100477,2026-03-06,Pune Plant,Precision Tools Co,MRO,Bearing Set,Anitha K,263,2564.91,674571.33,INR,Cancelled,2026-03-21,
+PO100328,2026-03-07,Chennai Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Deepa N,376,8687.96,3266672.96,INR,Cancelled,2026-04-04,
+PO100364,2026-03-07,Bengaluru R&D,Ampere Components,Electronics,PCB Assembly,Rahul M,128,1429.89,183025.92,INR,Closed,2026-03-16,2026-03-15
+PO100271,2026-03-08,Corporate HQ,Ampere Components,Electronics,Sensor Module,Rahul M,89,804.73,71620.97,INR,Approved,2026-04-13,
+PO100179,2026-03-09,Chennai Plant,Precision Tools Co,MRO,Bearing Set,Priya S,487,2629.92,1280771.04,INR,Open,2026-03-19,
+PO100221,2026-03-09,Corporate HQ,Ampere Components,Electronics,Sensor Module,Priya S,20,740.69,14813.8,INR,Cancelled,2026-04-11,
+PO100306,2026-03-10,Pune Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Deepa N,242,5143.3,1244678.6,INR,Closed,2026-04-11,2026-04-15
+PO100351,2026-03-10,Bengaluru R&D,Kaveri Circuits,Electronics,PCB Assembly,Vikram R,128,1541.2,197273.6,INR,Closed,2026-04-11,2026-04-15
+PO100055,2026-03-11,Bengaluru R&D,Vector Electronics,Electronics,Microcontroller Unit,Vikram R,60,336.73,20203.8,INR,Closed,2026-04-18,2026-04-29
+PO100475,2026-03-11,Pune Plant,Precision Tools Co,MRO,Safety Gloves (box),Vikram R,177,699.34,123783.18,INR,Closed,2026-03-18,2026-03-23
+PO100295,2026-03-12,Chennai Plant,Nimbus Systems,IT Hardware,Laptop,Deepa N,16,68832.9,1101326.4,INR,Open,2026-03-31,
+PO100285,2026-03-13,Bengaluru R&D,Insight Advisory,Professional Services,Consulting Hours,Vikram R,179,4653.06,832897.74,INR,Closed,2026-04-08,2026-04-16
+PO100549,2026-03-14,Pune Plant,Insight Advisory,Professional Services,Consulting Hours,Anitha K,161,4102.99,660581.39,INR,Open,2026-04-24,
+PO100561,2026-03-14,Chennai Plant,Sterling Industrial,MRO,Safety Gloves (box),Anitha K,307,686.99,210905.93,INR,Closed,2026-03-21,2026-03-29
+PO100013,2026-03-15,Corporate HQ,Insight Advisory,Professional Services,Audit Services,Priya S,36,246580.84,8876910.24,INR,Closed,2026-04-16,2026-04-26
+PO100264,2026-03-15,Chennai Plant,Nimbus Systems,IT Hardware,Laptop,Vikram R,8,65388.15,523105.2,INR,Closed,2026-04-11,2026-04-17
+PO100011,2026-03-16,Pune Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Rahul M,25,23324.72,583118.0,INR,Closed,2026-04-01,2026-03-31
+PO100277,2026-03-16,Bengaluru R&D,Kaveri Circuits,Electronics,Sensor Module,Vikram R,96,719.53,69074.88,INR,Open,2026-04-11,
+PO100389,2026-03-16,Pune Plant,SwiftMove Logistics,Logistics,Inbound Freight,Anitha K,3,37340.41,112021.23,INR,Closed,2026-04-03,2026-04-08
+PO100394,2026-03-16,Pune Plant,Ampere Components,Electronics,PCB Assembly,Deepa N,70,1482.81,103796.7,INR,Closed,2026-04-20,2026-05-01
+PO100554,2026-03-16,Corporate HQ,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Deepa N,4,22340.63,89362.52,INR,Open,2026-04-06,
+PO100153,2026-03-17,Bengaluru R&D,Precision Tools Co,MRO,Safety Gloves (box),Priya S,104,641.13,66677.52,INR,Open,2026-03-31,
+PO100263,2026-03-17,Chennai Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Deepa N,304,8595.74,2613104.96,INR,Closed,2026-03-24,2026-03-28
+PO100575,2026-03-18,Pune Plant,Steel Authority Supplies,Raw Materials,Copper Wire Coil,Priya S,157,9844.1,1545523.7,INR,Closed,2026-04-15,2026-04-20
+PO100541,2026-03-19,Chennai Plant,Vector Electronics,Electronics,PCB Assembly,Anitha K,206,1354.96,279121.76,INR,Closed,2026-03-26,2026-04-06
+PO100297,2026-03-20,Corporate HQ,Orbit IT Solutions,IT Hardware,Monitor 27in,Deepa N,18,20511.48,369206.64,INR,Closed,2026-03-27,2026-03-26
+PO100446,2026-03-20,Pune Plant,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Priya S,453,4919.34,2228461.02,INR,Open,2026-04-12,
+PO100210,2026-03-21,Bengaluru R&D,Ampere Components,Electronics,PCB Assembly,Anitha K,385,1470.74,566234.9,INR,Closed,2026-03-31,2026-04-06
+PO100218,2026-03-22,Chennai Plant,Insight Advisory,Professional Services,Audit Services,Anitha K,27,257837.21,6961604.67,INR,Closed,2026-05-06,2026-05-13
+PO100175,2026-03-23,Pune Plant,Precision Tools Co,MRO,Lubricant Drum,Vikram R,480,9494.62,4557417.6,INR,Closed,2026-04-03,2026-04-10
+PO100371,2026-03-23,Bengaluru R&D,Orbit IT Solutions,IT Hardware,Monitor 27in,Rahul M,9,18340.38,165063.42,INR,Closed,2026-04-21,2026-04-21
+PO100502,2026-03-23,Pune Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Vikram R,10,23410.19,234101.9,INR,Closed,2026-04-19,2026-04-24
+PO100350,2026-03-25,Corporate HQ,Orbit IT Solutions,IT Hardware,Network Switch,Vikram R,28,47581.27,1332275.56,INR,Closed,2026-05-01,2026-04-28
+PO100292,2026-03-26,Corporate HQ,Steel Authority Supplies,Raw Materials,Cold Rolled Steel Sheet,Priya S,314,5773.24,1812797.36,INR,Closed,2026-05-01,2026-04-30
+PO100526,2026-03-26,Bengaluru R&D,Steel Authority Supplies,Raw Materials,Aluminium Ingot,Anitha K,25,23367.51,584187.75,INR,Closed,2026-04-27,2026-05-05
+PO100183,2026-03-27,Chennai Plant,Deccan Alloys,Raw Materials,Copper Wire Coil,Rahul M,420,9521.86,3999181.2,INR,Approved,2026-04-24,
+PO100043,2026-03-28,Chennai Plant,Bridgepoint Consulting,Professional Services,Consulting Hours,Rahul M,383,4679.62,1792294.46,INR,Cancelled,2026-04-29,
+PO100467,2026-03-29,Pune Plant,Coastal Metals Ltd,Raw Materials,Copper Wire Coil,Deepa N,21,9020.78,189436.38,INR,Closed,2026-04-15,2026-04-10
+PO100499,2026-03-29,Chennai Plant,Coastal Metals Ltd,Raw Materials,Aluminium Ingot,Priya S,22,20574.42,452637.24,INR,Closed,2026-04-20,2026-05-02
+PO100289,2026-03-30,Chennai Plant,Deccan Alloys,Raw Materials,Aluminium Ingot,Vikram R,32,19948.69,638358.08,INR,Closed,2026-05-05,2026-05-03
+PO100213,2026-03-31,Corporate HQ,Ampere Components,Electronics,Microcontroller Unit,Vikram R,454,314.85,142941.9,INR,Closed,2026-04-10,2026-04-08
+PO100338,2026-03-31,Chennai Plant,Bluewave Freight,Logistics,Warehouse Handling,Deepa N,5,14798.63,73993.15,INR,Closed,2026-05-10,2026-05-15
+PO100353,2026-03-31,Pune Plant,Kaveri Circuits,Electronics,PCB Assembly,Vikram R,181,1459.01,264080.81,INR,Closed,2026-04-10,2026-04-18
+PO100580,2026-03-31,Pune Plant,Precision Tools Co,MRO,Bearing Set,Priya S,433,2306.22,998593.26,INR,Closed,2026-05-05,2026-04-30

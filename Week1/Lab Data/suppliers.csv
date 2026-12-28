@@ -1,0 +1,15 @@
+Supplier Number,Supplier,City,State,Payment Terms,MSME,Supplier Rating
+SUP1001,Ampere Components,Bengaluru,Karnataka,Net 30,N,C
+SUP1002,Bluewave Freight,CHENNAI ,Tamil Nadu,Net 45,N,B
+SUP1003,Bridgepoint Consulting,Bengaluru,Karnataka,Net 60,Y,A
+SUP1004,Coastal Metals Ltd,Visakhapatnam,Andhra Pradesh,Net 30,N,C
+SUP1005,Deccan Alloys,Hyderabad,Telangana,Net 45,Y,A
+SUP1006,Insight Advisory,Gurugram,Haryana,,N,B
+SUP1007,Kaveri Circuits,mysuru,Karnataka,Net 45,Y,A
+SUP1008,Nimbus Systems,Pune,Maharashtra,Net 60,Y,C
+SUP1009,Orbit IT Solutions,chennai,Tamil Nadu,Net 30,N,B
+SUP1010,Precision Tools Co,Rajkot,Gujarat,,Y,C
+SUP1011,Steel Authority Supplies,Jamshedpur,Jharkhand,Net 30,Y,C
+SUP1012,Sterling Industrial,Coimbatore,Tamil Nadu,Net 45,Y,A
+SUP1013,SwiftMove Logistics,Mumbai,Maharashtra,Net 60,Y,A
+SUP1014,Vector Electronics, Noida,Uttar Pradesh,Net 30,Y,C
